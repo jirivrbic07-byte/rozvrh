@@ -36,12 +36,9 @@ describe('říjnový rozvrh', () => {
 
 describe('listopadový rozvrh', () => {
   it('obsahuje týdny 45–48 včetně nových kurzů', () => {
-    expect(scheduleData.weeks.slice(-4).map((week) => week.id)).toEqual([
-      '45',
-      '46',
-      '47',
-      '48',
-    ]);
+    expect(scheduleData.weeks.map((week) => week.id)).toEqual(
+      expect.arrayContaining(['45', '46', '47', '48']),
+    );
     expect(scheduleData.weeks.find((week) => week.id === '45')?.startDate).toBe(
       '2026-11-02',
     );
@@ -71,6 +68,47 @@ describe('listopadový rozvrh', () => {
       true,
     );
     expect(blocks.some((block) => block.dayId === 'tue')).toBe(false);
+  });
+});
+
+describe('prosincový rozvrh', () => {
+  it('obsahuje týdny 49–53 včetně IV. ročníku a SZZ-7A', () => {
+    expect(scheduleData.weeks.slice(-5).map((week) => week.id)).toEqual([
+      '49',
+      '50',
+      '51',
+      '52',
+      '53',
+    ]);
+    expect(scheduleData.weeks.find((week) => week.id === '49')?.startDate).toBe(
+      '2026-11-30',
+    );
+    expect(scheduleData.weeks.find((week) => week.id === '53')?.endDate).toBe(
+      '2027-01-01',
+    );
+    expect(scheduleData.classes).toEqual(
+      expect.arrayContaining([
+        'IV/1A/2026',
+        'IV/6A/2026',
+        'SZZ-7A',
+      ]),
+    );
+    expect(scheduleData.classrooms).toMatchObject({
+      'IV/1A/2026': '18',
+      'IV/6A/2026': '6B-99',
+    });
+  });
+
+  it('má v 49. týdnu výuku ZOP BS-3A od pondělí 30. 11.', () => {
+    const week49 = scheduleData.weeks.find((week) => week.id === '49');
+    const blocks = week49 ? getBlocks(week49, 'ZOP BS-3A') : [];
+    expect(blocks[0]).toMatchObject({
+      dayId: 'mon',
+      slotStart: 0,
+      slotEnd: 1,
+      raw: 'KRI Bul S33 . 45-46',
+    });
+    expect(blocks.some((block) => block.dayId === 'fri')).toBe(true);
   });
 });
 

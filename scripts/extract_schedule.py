@@ -27,6 +27,12 @@ CLASS_ORDER = [
     "III/2A/2026",
     "III/3A/2026",
     "III/4A/2026",
+    "IV/1A/2026",
+    "IV/2A/2026",
+    "IV/3A/2026",
+    "IV/4A/2026",
+    "IV/5A/2026",
+    "IV/6A/2026",
     "ZOP VŠ-4A",
     "TECC AB-26A",
     "TECC LE-5A",
@@ -35,13 +41,14 @@ CLASS_ORDER = [
     "SZZ-4A",
     "SZZ-5A",
     "SZZ-6A",
+    "SZZ-7A",
     "PSZ-18A",
     "IS ETŘ-Z-12A",
     "VZOČ-10A",
 ]
 
 SKIP_LABELS = {"Třída", "KURZ", "ZOP_2022"}
-ROOM_LIKE = re.compile(r"^(?:\d+|6A-P\d+)$", re.IGNORECASE)
+ROOM_LIKE = re.compile(r"^(?:\d+|\d+[A-Z](?:-P\d+|-\d+))$", re.IGNORECASE)
 DAY_IDS = ["mon", "tue", "wed", "thu", "fri"]
 
 
