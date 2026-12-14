@@ -1,6 +1,6 @@
 # Rozvrh výcviku
 
-Responzivní aplikace pro školní a výcvikový rozvrh. Data rozvrhu pokrývají týdny 36–53 (září až prosinec 2026, týden 53 končí 1. 1. 2027), jsou převedena z dodaných Excelů a zahrnují třídy `ZOP BS-3A`, I/1A–I/5A, II/1A–II/4A, III/1A–III/4A a IV/1A–IV/6A včetně kmenových učeben. Volba třídy se ukládá do `localStorage` a osobní poznámky se synchronizují přes Firebase.
+Responzivní aplikace pro školní a výcvikový rozvrh. Data rozvrhu pokrývají týdny 36–53 roku 2026 a 1–4 roku 2027 (září 2026 až leden 2027), jsou převedena z dodaných Excelů a zahrnují třídy `ZOP BS-3A`, I/1A–I/5A, II/1A–II/4A, III/1A–III/4A IV/1A–IV/6A a `ZOP VŠ-5A/2027` včetně kmenových učeben. Volba třídy se ukládá do `localStorage` a osobní poznámky se synchronizují přes Firebase.
 
 V detailu hodiny lze přidat PDF, DOC a DOCX dokumenty do velikosti 20 MB. Soubory se ukládají lokálně do IndexedDB daného prohlížeče, takže nevyžadují Firebase Storage ani placený tarif. Nejsou však automaticky dostupné na jiném zařízení. Průzkumník sdružuje poznámky, popisy a dokumenty a umí je filtrovat podle více předmětů a rozsahu data výuky.
 

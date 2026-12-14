@@ -34,6 +34,7 @@ CLASS_ORDER = [
     "IV/5A/2026",
     "IV/6A/2026",
     "ZOP VŠ-4A",
+    "ZOP VŠ-5A/2027",
     "TECC AB-26A",
     "TECC LE-5A",
     "TECC LE-6A",
@@ -46,6 +47,9 @@ CLASS_ORDER = [
     "IS ETŘ-Z-12A",
     "VZOČ-10A",
 ]
+
+# Lednový Excel píše k některým třídám ročník; v aplikaci zůstává původní název.
+CLASS_ALIASES = {"ZOP BS-3A/2026": "ZOP BS-3A"}
 
 SKIP_LABELS = {"Třída", "KURZ", "ZOP_2022"}
 ROOM_LIKE = re.compile(r"^(?:\d+|\d+[A-Z](?:-P\d+|-\d+))$", re.IGNORECASE)
@@ -80,7 +84,8 @@ def normalize_class_name(value: object) -> str | None:
         return None
     if ROOM_LIKE.fullmatch(text):
         return None
-    return re.sub(r"\s+p\.\s*$", "", text, flags=re.IGNORECASE).strip()
+    name = re.sub(r"\s+p\.\s*$", "", text, flags=re.IGNORECASE).strip()
+    return CLASS_ALIASES.get(name, name)
 
 
 def find_sheet_layout(worksheet) -> tuple[int, int, int] | None:
@@ -268,7 +273,7 @@ def main() -> None:
         ),
         "classes": classes,
         "classrooms": classrooms,
-        "weeks": sorted(weeks, key=lambda week: int(str(week["id"]))),
+        "weeks": sorted(weeks, key=lambda week: str(week["startDate"])),
     }
     output.parent.mkdir(parents=True, exist_ok=True)
     json_text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"

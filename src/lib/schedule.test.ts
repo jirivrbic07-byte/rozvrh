@@ -73,7 +73,7 @@ describe('listopadový rozvrh', () => {
 
 describe('prosincový rozvrh', () => {
   it('obsahuje týdny 49–53 včetně IV. ročníku a SZZ-7A', () => {
-    expect(scheduleData.weeks.slice(-5).map((week) => week.id)).toEqual([
+    expect(scheduleData.weeks.slice(-9, -4).map((week) => week.id)).toEqual([
       '49',
       '50',
       '51',
@@ -109,6 +109,24 @@ describe('prosincový rozvrh', () => {
       raw: 'KRI Bul S33 . 45-46',
     });
     expect(blocks.some((block) => block.dayId === 'fri')).toBe(true);
+  });
+});
+
+describe('lednový rozvrh', () => {
+  it('řadí týdny 1–4 roku 2027 za prosinec', () => {
+    expect(scheduleData.weeks.slice(-4).map((week) => week.id)).toEqual(['1', '2', '3', '4']);
+    expect(scheduleData.weeks.slice(-4)[0].startDate).toBe('2027-01-04');
+    expect(scheduleData.weeks[scheduleData.weeks.length - 1].endDate).toBe('2027-01-29');
+    const starts = scheduleData.weeks.map((week) => week.startDate);
+    expect(starts).toEqual([...starts].sort());
+  });
+
+  it('vede ZOP BS-3A pod původním názvem a přidává ZOP VŠ-5A/2027', () => {
+    expect(scheduleData.classes).not.toContain('ZOP BS-3A/2026');
+    expect(scheduleData.classrooms).toMatchObject({ 'ZOP VŠ-5A/2027': '6A-P23' });
+    expect(
+      scheduleData.weeks.slice(-4).every((week) => getBlocks(week, 'ZOP BS-3A').length > 0),
+    ).toBe(true);
   });
 });
 

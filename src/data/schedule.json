@@ -1,5 +1,5 @@
 {
-  "source": "ROZVRH - ZÃÅÃ (1).xlsx, ROZVRH - ŘÍJEN (1).xlsx, Bez názvu.xlsx, ROZVRH - PROSINEC.xlsx",
+  "source": "ROZVRH - ZÃÅÃ (1).xlsx, ROZVRH - ŘÍJEN (1).xlsx, Bez názvu.xlsx, ROZVRH - PROSINEC.xlsx, ROZVRH - LEDEN.xlsx",
   "classes": [
     "ZOP BS-3A",
     "I/1A/2026",
@@ -22,6 +22,7 @@
     "IV/5A/2026",
     "IV/6A/2026",
     "ZOP VŠ-4A",
+    "ZOP VŠ-5A/2027",
     "TECC AB-26A",
     "TECC LE-5A",
     "TECC LE-6A",
@@ -58,7 +59,8 @@
     "ZOP VŠ-4A": "6A-P23",
     "VZOČ-10A": "225",
     "IS ETŘ-Z-12A": "16",
-    "PSZ-18A": "6A-P2"
+    "PSZ-18A": "6A-P2",
+    "ZOP VŠ-5A/2027": "6A-P23"
   },
   "weeks": [
     {
@@ -1328,7 +1330,14 @@
             "raw": "AIT Jav,Maz 016, 017 1-2"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -1336,6 +1345,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -2748,6 +2758,12 @@
             "raw": "PRA Jar 11-12"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [
           {
             "id": "w37-zop-v-4a-mon-0-1-1",
@@ -2855,6 +2871,7 @@
             "raw": "KRI Koš 17-18"
           }
         ],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [
           {
             "id": "w37-tecc-ab-26a-mon-0-5-1",
@@ -2891,6 +2908,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -4450,6 +4468,12 @@
             "raw": "SPP Vys 13-14"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [
           {
             "id": "w38-zop-v-4a-mon-0-3-1",
@@ -4578,6 +4602,7 @@
             "raw": "PDP Šaf,Jad 35-36"
           }
         ],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -4585,6 +4610,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -5892,7 +5918,14 @@
             "raw": "PRA Jar 21-22"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -5915,6 +5948,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -7124,7 +7158,14 @@
             "raw": "PRA Jar 29-30"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -7132,6 +7173,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -8558,6 +8600,12 @@
             "raw": "KPE Jed 13-14"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [
           {
             "id": "w41-zop-v-4a-mon-0-1-1",
@@ -8672,6 +8720,7 @@
             "raw": "PDP Šaf,Jad 43-44"
           }
         ],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -8694,6 +8743,7 @@
         ],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -10183,6 +10233,12 @@
             "raw": "KPE Jed 17-18"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [
           {
             "id": "w42-zop-v-4a-mon-0-3-1",
@@ -10262,6 +10318,7 @@
             "raw": "ZDP Šaf,Jad 19-24"
           }
         ],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -10269,6 +10326,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -11485,7 +11543,14 @@
             "raw": "SPP Vys . 33-38"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -11493,6 +11558,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": []
@@ -12478,7 +12544,14 @@
             "raw": "KRI Raš 028, 017 . 31-32"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -12486,6 +12559,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": [
@@ -13495,6 +13569,12 @@
             "raw": "AIT Jav,Maz 016, 017 29-30"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [
           {
             "id": "w45-zop-v-4a-mon-0-3-1",
@@ -13609,6 +13689,7 @@
             "raw": "PDP Šaf,Jad Přezkoušení 55-56"
           }
         ],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [
           {
@@ -13667,6 +13748,7 @@
           }
         ],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [
           {
@@ -14768,6 +14850,12 @@
             "raw": "PDP Kop,Nov 27-28"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [
           {
             "id": "w46-zop-v-4a-mon-0-1-1",
@@ -14854,6 +14942,7 @@
             "raw": "Vyřazení etapy"
           }
         ],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -14861,6 +14950,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": [
@@ -15653,7 +15743,14 @@
             "raw": "SDP Syc 37-38"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -15661,6 +15758,7 @@
         "SZZ-4A": [],
         "SZZ-5A": [],
         "SZZ-6A": [],
+        "SZZ-7A": [],
         "PSZ-18A": [],
         "IS ETŘ-Z-12A": [],
         "VZOČ-10A": [
@@ -16663,7 +16761,14 @@
             "raw": "KRI Raš S33 41-42"
           }
         ],
+        "IV/1A/2026": [],
+        "IV/2A/2026": [],
+        "IV/3A/2026": [],
+        "IV/4A/2026": [],
+        "IV/5A/2026": [],
+        "IV/6A/2026": [],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [
@@ -16729,6 +16834,7 @@
             "raw": "SZZ Jed 7-8"
           }
         ],
+        "SZZ-7A": [],
         "PSZ-18A": [
           {
             "id": "w48-psz-18a-mon-0-0-1",
@@ -18115,6 +18221,7 @@
           }
         ],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -19677,6 +19784,7 @@
           }
         ],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -21147,6 +21255,7 @@
           }
         ],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -21854,6 +21963,7 @@
           }
         ],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
@@ -22771,6 +22881,6495 @@
           }
         ],
         "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
+        "TECC AB-26A": [],
+        "TECC LE-5A": [],
+        "TECC LE-6A": [],
+        "SZZ-3A": [],
+        "SZZ-4A": [],
+        "SZZ-5A": [],
+        "SZZ-6A": [],
+        "SZZ-7A": [],
+        "PSZ-18A": [],
+        "IS ETŘ-Z-12A": [],
+        "VZOČ-10A": []
+      }
+    },
+    {
+      "id": "1",
+      "label": "Týden 1",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-08",
+      "days": [
+        {
+          "id": "mon",
+          "date": "2027-01-04"
+        },
+        {
+          "id": "tue",
+          "date": "2027-01-05"
+        },
+        {
+          "id": "wed",
+          "date": "2027-01-06"
+        },
+        {
+          "id": "thu",
+          "date": "2027-01-07"
+        },
+        {
+          "id": "fri",
+          "date": "2027-01-08"
+        }
+      ],
+      "schedules": {
+        "ZOP BS-3A": [
+          {
+            "id": "w1-zop-bs-3a-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Kas,Jar . 1-2"
+          },
+          {
+            "id": "w1-zop-bs-3a-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Kas,Jar 425, 6A - PC . 3-6"
+          },
+          {
+            "id": "w1-zop-bs-3a-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas,Jar 425, 6A - PC . 7-8"
+          },
+          {
+            "id": "w1-zop-bs-3a-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Kas,Jar . 9-10"
+          },
+          {
+            "id": "w1-zop-bs-3a-tue-2-5-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Kas,Jar 425, 6A - PC . 11-14"
+          },
+          {
+            "id": "w1-zop-bs-3a-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas,Jar 425, 6A - PC . 15-16"
+          },
+          {
+            "id": "w1-zop-bs-3a-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čer 1-6"
+          },
+          {
+            "id": "w1-zop-bs-3a-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čer S33 . 7-8"
+          },
+          {
+            "id": "w1-zop-bs-3a-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Bul 1-6"
+          },
+          {
+            "id": "w1-zop-bs-3a-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul S33 . 7-8"
+          },
+          {
+            "id": "w1-zop-bs-3a-fri-0-3-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Kas vyhodnocení 17-20"
+          },
+          {
+            "id": "w1-zop-bs-3a-fri-4-5-12",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Čer 9-10"
+          }
+        ],
+        "I/1A/2026": [],
+        "I/2A/2026": [],
+        "I/3A/2026": [],
+        "I/4A/2026": [],
+        "I/5A/2026": [],
+        "II/1A/2026": [
+          {
+            "id": "w1-ii-1a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vys 1-6"
+          },
+          {
+            "id": "w1-ii-1a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vys 016, 017 . 7-8"
+          },
+          {
+            "id": "w1-ii-1a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Vys 9-10"
+          },
+          {
+            "id": "w1-ii-1a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Liš 1-2"
+          },
+          {
+            "id": "w1-ii-1a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Ber 1-2"
+          },
+          {
+            "id": "w1-ii-1a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Ber 3-4"
+          },
+          {
+            "id": "w1-ii-1a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Jar,Šiz . 1-2"
+          },
+          {
+            "id": "w1-ii-1a-2026-wed-2-5-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Jar,Šiz 425, 6A - PC . 3-6"
+          },
+          {
+            "id": "w1-ii-1a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Jar,Šiz 425, 6A - PC . 7-8"
+          },
+          {
+            "id": "w1-ii-1a-2026-thu-0-1-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Jar,Šiz . 9-10"
+          },
+          {
+            "id": "w1-ii-1a-2026-thu-2-5-11",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Jar,Šiz 425, 6A - PC . 11-14"
+          },
+          {
+            "id": "w1-ii-1a-2026-thu-7-8-12",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Jar,Šiz 425, 6A - PC . 15-16"
+          },
+          {
+            "id": "w1-ii-1a-2026-fri-0-1-13",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Maz,Lia 028, 017 11-12"
+          },
+          {
+            "id": "w1-ii-1a-2026-fri-2-5-14",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SPP Vys 13-16"
+          }
+        ],
+        "II/2A/2026": [
+          {
+            "id": "w1-ii-2a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čep 1-6"
+          },
+          {
+            "id": "w1-ii-2a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep 028, 029 . 7-8"
+          },
+          {
+            "id": "w1-ii-2a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Kou,Maz 017, 029 9-10"
+          },
+          {
+            "id": "w1-ii-2a-2026-tue-2-5-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SPP Čep 11-14"
+          },
+          {
+            "id": "w1-ii-2a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep . 15-16"
+          },
+          {
+            "id": "w1-ii-2a-2026-wed-0-5-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čep 17-22"
+          },
+          {
+            "id": "w1-ii-2a-2026-wed-7-8-7",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep 23-24"
+          },
+          {
+            "id": "w1-ii-2a-2026-thu-0-3-8",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Koš 1-4"
+          },
+          {
+            "id": "w1-ii-2a-2026-thu-4-5-9",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Koš S33 5-6"
+          },
+          {
+            "id": "w1-ii-2a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Ber 1-2"
+          },
+          {
+            "id": "w1-ii-2a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Koš . 7-8"
+          },
+          {
+            "id": "w1-ii-2a-2026-fri-2-3-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Čep . 25-26"
+          },
+          {
+            "id": "w1-ii-2a-2026-fri-4-5-13",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Ber 3-4"
+          }
+        ],
+        "II/3A/2026": [
+          {
+            "id": "w1-ii-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Raš 1-2"
+          },
+          {
+            "id": "w1-ii-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Jan 1-2"
+          },
+          {
+            "id": "w1-ii-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Syc 1-2"
+          },
+          {
+            "id": "w1-ii-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Syc 3-4"
+          },
+          {
+            "id": "w1-ii-3a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Jan . 3-8"
+          },
+          {
+            "id": "w1-ii-3a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Jan S33 9-10"
+          },
+          {
+            "id": "w1-ii-3a-2026-wed-0-3-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Raš 3-6"
+          },
+          {
+            "id": "w1-ii-3a-2026-wed-4-5-8",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Raš S33 . 7-8"
+          },
+          {
+            "id": "w1-ii-3a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Raš 9-10"
+          },
+          {
+            "id": "w1-ii-3a-2026-thu-0-5-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SDP Syc . 5-10"
+          },
+          {
+            "id": "w1-ii-3a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Syc . 11-12"
+          },
+          {
+            "id": "w1-ii-3a-2026-fri-0-1-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Jan 11-12"
+          },
+          {
+            "id": "w1-ii-3a-2026-fri-2-3-13",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Lia,Maz 028, 017 13-14"
+          },
+          {
+            "id": "w1-ii-3a-2026-fri-4-5-14",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Jan 15-16"
+          }
+        ],
+        "II/4A/2026": [
+          {
+            "id": "w1-ii-4a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vod 1-6"
+          },
+          {
+            "id": "w1-ii-4a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vod S33 PC 7-8"
+          },
+          {
+            "id": "w1-ii-4a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac 1-2"
+          },
+          {
+            "id": "w1-ii-4a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Bul 1-2"
+          },
+          {
+            "id": "w1-ii-4a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Vod 9-10"
+          },
+          {
+            "id": "w1-ii-4a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac 3-4"
+          },
+          {
+            "id": "w1-ii-4a-2026-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SDP Kac . 5-10"
+          },
+          {
+            "id": "w1-ii-4a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac . 11-12"
+          },
+          {
+            "id": "w1-ii-4a-2026-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vod odp. hod. 17-24 11-16"
+          },
+          {
+            "id": "w1-ii-4a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vod 17-18"
+          },
+          {
+            "id": "w1-ii-4a-2026-fri-0-3-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Bul 3-6"
+          },
+          {
+            "id": "w1-ii-4a-2026-fri-4-5-12",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul S33 . 7-8"
+          }
+        ],
+        "III/1A/2026": [
+          {
+            "id": "w1-iii-1a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Šmo,Jad 25-28"
+          },
+          {
+            "id": "w1-iii-1a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SCP Čer 1-2"
+          },
+          {
+            "id": "w1-iii-1a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PPČ Šmo,Han TV - SŠ . 13-14"
+          },
+          {
+            "id": "w1-iii-1a-2026-tue-0-5-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SCP Čer přednáška SCP 3-8"
+          },
+          {
+            "id": "w1-iii-1a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz 69-70"
+          },
+          {
+            "id": "w1-iii-1a-2026-wed-0-5-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šmo,Han Kladno 49-54"
+          },
+          {
+            "id": "w1-iii-1a-2026-wed-7-8-7",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul 51-52"
+          },
+          {
+            "id": "w1-iii-1a-2026-thu-0-3-8",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Čep 81-84"
+          },
+          {
+            "id": "w1-iii-1a-2026-thu-4-5-9",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Jav 016, 029 47-48"
+          },
+          {
+            "id": "w1-iii-1a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep 028, 017 85-86"
+          },
+          {
+            "id": "w1-iii-1a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Šiz S33 . 71-72"
+          },
+          {
+            "id": "w1-iii-1a-2026-fri-2-3-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Šiz 73-74"
+          },
+          {
+            "id": "w1-iii-1a-2026-fri-4-5-13",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Šmo,Han 45-46"
+          }
+        ],
+        "III/2A/2026": [
+          {
+            "id": "w1-iii-2a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Hul,Šen Kladno 43-48"
+          },
+          {
+            "id": "w1-iii-2a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 79-80"
+          },
+          {
+            "id": "w1-iii-2a-2026-tue-0-3-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Hul,Šen 25-28"
+          },
+          {
+            "id": "w1-iii-2a-2026-tue-4-5-4",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe 69-70"
+          },
+          {
+            "id": "w1-iii-2a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 81-82"
+          },
+          {
+            "id": "w1-iii-2a-2026-wed-0-1-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Uhe S33 . 71-72"
+          },
+          {
+            "id": "w1-iii-2a-2026-wed-2-3-7",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 47-48"
+          },
+          {
+            "id": "w1-iii-2a-2026-wed-4-5-8",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 83-84"
+          },
+          {
+            "id": "w1-iii-2a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Liš 43-44"
+          },
+          {
+            "id": "w1-iii-2a-2026-thu-0-5-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PRA Uhe RADIKALIZACE - přednáška externista 73-78"
+          },
+          {
+            "id": "w1-iii-2a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Uhe RADIKALIZACE - přednáška externista 79-80"
+          },
+          {
+            "id": "w1-iii-2a-2026-fri-0-1-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SCP Čer 1-2"
+          },
+          {
+            "id": "w1-iii-2a-2026-fri-2-3-13",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 49-50"
+          },
+          {
+            "id": "w1-iii-2a-2026-fri-4-5-14",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 85-86"
+          }
+        ],
+        "III/3A/2026": [
+          {
+            "id": "w1-iii-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou 65-66"
+          },
+          {
+            "id": "w1-iii-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Váv,Sot 45-46"
+          },
+          {
+            "id": "w1-iii-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 67-68"
+          },
+          {
+            "id": "w1-iii-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 79-80"
+          },
+          {
+            "id": "w1-iii-3a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Váv,Sot Kladno 43-48"
+          },
+          {
+            "id": "w1-iii-3a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 81-82"
+          },
+          {
+            "id": "w1-iii-3a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Vaš 51-52"
+          },
+          {
+            "id": "w1-iii-3a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Vaš . 53-54"
+          },
+          {
+            "id": "w1-iii-3a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 83-84"
+          },
+          {
+            "id": "w1-iii-3a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Vaš 55-56"
+          },
+          {
+            "id": "w1-iii-3a-2026-thu-0-5-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SCP Čer přednáška SCP 1-6"
+          },
+          {
+            "id": "w1-iii-3a-2026-thu-7-8-12",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Váv,Sot 47-48"
+          },
+          {
+            "id": "w1-iii-3a-2026-fri-0-1-13",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou 69-70"
+          },
+          {
+            "id": "w1-iii-3a-2026-fri-2-3-14",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Bou S33 . 71-72"
+          },
+          {
+            "id": "w1-iii-3a-2026-fri-4-5-15",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 85-86"
+          }
+        ],
+        "III/4A/2026": [
+          {
+            "id": "w1-iii-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Kop,Nov 47-48"
+          },
+          {
+            "id": "w1-iii-4a-2026-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "TPŘ Kop,Nov 25-28"
+          },
+          {
+            "id": "w1-iii-4a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 79-80"
+          },
+          {
+            "id": "w1-iii-4a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Raš 51-52"
+          },
+          {
+            "id": "w1-iii-4a-2026-tue-2-3-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Kop,Nov 49-50"
+          },
+          {
+            "id": "w1-iii-4a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Raš 53-54"
+          },
+          {
+            "id": "w1-iii-4a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 81-82"
+          },
+          {
+            "id": "w1-iii-4a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Kop,Nov 51-52"
+          },
+          {
+            "id": "w1-iii-4a-2026-wed-2-3-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PPČ Kop,Nov TV - SŠ . 13-14"
+          },
+          {
+            "id": "w1-iii-4a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 83-84"
+          },
+          {
+            "id": "w1-iii-4a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vys zákon o zbraních a střelivu (externista) 85-86"
+          },
+          {
+            "id": "w1-iii-4a-2026-thu-0-5-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Kop,Nov Kladno 49-54"
+          },
+          {
+            "id": "w1-iii-4a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SCP Čer 1-2"
+          },
+          {
+            "id": "w1-iii-4a-2026-fri-0-1-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Jar,Mak 016, 029 PC 71-72"
+          },
+          {
+            "id": "w1-iii-4a-2026-fri-2-3-15",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Jar 73-74"
+          },
+          {
+            "id": "w1-iii-4a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula . 87-88"
+          }
+        ],
+        "IV/1A/2026": [
+          {
+            "id": "w1-iv-1a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 19-20"
+          },
+          {
+            "id": "w1-iv-1a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Lia,Maz 028, 017 13-14"
+          },
+          {
+            "id": "w1-iv-1a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Koš 9-10"
+          },
+          {
+            "id": "w1-iv-1a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz 15-16"
+          },
+          {
+            "id": "w1-iv-1a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šaf,Jad Hloubětín 13-18"
+          },
+          {
+            "id": "w1-iv-1a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 11-12"
+          },
+          {
+            "id": "w1-iv-1a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Lia,Maz 028, 017 15-16"
+          },
+          {
+            "id": "w1-iv-1a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Koš 13-14"
+          },
+          {
+            "id": "w1-iv-1a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Šaf,Jad 7-8"
+          },
+          {
+            "id": "w1-iv-1a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Jed,Nok . 9-10"
+          },
+          {
+            "id": "w1-iv-1a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 21-22"
+          },
+          {
+            "id": "w1-iv-1a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Lia,Maz 028, 017 17-18"
+          },
+          {
+            "id": "w1-iv-1a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Šaf,Jad 1-2"
+          },
+          {
+            "id": "w1-iv-1a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Šaf,Jad 3-4"
+          },
+          {
+            "id": "w1-iv-1a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 23-24"
+          },
+          {
+            "id": "w1-iv-1a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Dou 13-14"
+          },
+          {
+            "id": "w1-iv-1a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Maz 028, 017 19-20"
+          }
+        ],
+        "IV/2A/2026": [
+          {
+            "id": "w1-iv-2a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 19-20"
+          },
+          {
+            "id": "w1-iv-2a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SJP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-2a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Šmo,Knt 7-8"
+          },
+          {
+            "id": "w1-iv-2a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou 17-18"
+          },
+          {
+            "id": "w1-iv-2a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou 19-20"
+          },
+          {
+            "id": "w1-iv-2a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Hab 11-12"
+          },
+          {
+            "id": "w1-iv-2a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 21-22"
+          },
+          {
+            "id": "w1-iv-2a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou 23-24"
+          },
+          {
+            "id": "w1-iv-2a-2026-wed-0-1-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul 11-12"
+          },
+          {
+            "id": "w1-iv-2a-2026-wed-2-3-10",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 016, 029 13-14"
+          },
+          {
+            "id": "w1-iv-2a-2026-wed-4-5-11",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul 13-14"
+          },
+          {
+            "id": "w1-iv-2a-2026-wed-7-8-12",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-2a-2026-thu-0-1-13",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 21-22"
+          },
+          {
+            "id": "w1-iv-2a-2026-thu-2-3-14",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Hab 13-14"
+          },
+          {
+            "id": "w1-iv-2a-2026-thu-4-5-15",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Knt,Váv 9-10"
+          },
+          {
+            "id": "w1-iv-2a-2026-thu-7-8-16",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Jav 016, 029 15-16"
+          },
+          {
+            "id": "w1-iv-2a-2026-fri-0-1-17",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 23-24"
+          },
+          {
+            "id": "w1-iv-2a-2026-fri-2-5-18",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SDP Hab 15-18"
+          }
+        ],
+        "IV/3A/2026": [
+          {
+            "id": "w1-iv-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 19-20"
+          },
+          {
+            "id": "w1-iv-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Liš 9-10"
+          },
+          {
+            "id": "w1-iv-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Maz 017, 029 13-14"
+          },
+          {
+            "id": "w1-iv-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Liš 11-12"
+          },
+          {
+            "id": "w1-iv-3a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Liš 13-14"
+          },
+          {
+            "id": "w1-iv-3a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Tax 1-2"
+          },
+          {
+            "id": "w1-iv-3a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Maz 017, 029 15-16"
+          },
+          {
+            "id": "w1-iv-3a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-3a-2026-wed-0-1-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Tax 11-12"
+          },
+          {
+            "id": "w1-iv-3a-2026-wed-2-3-10",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Liš S33 . 15-16"
+          },
+          {
+            "id": "w1-iv-3a-2026-wed-4-5-11",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Hul,Šen 5-6"
+          },
+          {
+            "id": "w1-iv-3a-2026-wed-7-8-12",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Hul,Šen 7-8"
+          },
+          {
+            "id": "w1-iv-3a-2026-thu-0-1-13",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 21-22"
+          },
+          {
+            "id": "w1-iv-3a-2026-thu-2-3-14",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 5-6"
+          },
+          {
+            "id": "w1-iv-3a-2026-thu-4-5-15",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš 17-18"
+          },
+          {
+            "id": "w1-iv-3a-2026-thu-7-8-16",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Tax 13-14"
+          },
+          {
+            "id": "w1-iv-3a-2026-fri-0-1-17",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 23-24"
+          },
+          {
+            "id": "w1-iv-3a-2026-fri-2-3-18",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Tax 3-4"
+          },
+          {
+            "id": "w1-iv-3a-2026-fri-4-5-19",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Tax 15-16"
+          }
+        ],
+        "IV/4A/2026": [
+          {
+            "id": "w1-iv-4a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Bul 9-12"
+          },
+          {
+            "id": "w1-iv-4a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-4a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul 13-14"
+          },
+          {
+            "id": "w1-iv-4a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul S33 . 15-16"
+          },
+          {
+            "id": "w1-iv-4a-2026-tue-2-3-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Aula 19-20"
+          },
+          {
+            "id": "w1-iv-4a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul 17-18"
+          },
+          {
+            "id": "w1-iv-4a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Lia,Jav 016, 028 13-14"
+          },
+          {
+            "id": "w1-iv-4a-2026-wed-0-5-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Váv,Sot Hloubětín 7-12"
+          },
+          {
+            "id": "w1-iv-4a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Lia,Jav 016, 028 15-16"
+          },
+          {
+            "id": "w1-iv-4a-2026-thu-0-1-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Váv,Sot 9-10"
+          },
+          {
+            "id": "w1-iv-4a-2026-thu-2-3-11",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Kas 17-18"
+          },
+          {
+            "id": "w1-iv-4a-2026-thu-4-5-12",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 21-22"
+          },
+          {
+            "id": "w1-iv-4a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas 19-20"
+          },
+          {
+            "id": "w1-iv-4a-2026-fri-0-3-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Váv,Sot 5-8"
+          },
+          {
+            "id": "w1-iv-4a-2026-fri-4-5-15",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Kas 21-22"
+          }
+        ],
+        "IV/5A/2026": [
+          {
+            "id": "w1-iv-5a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 13-14"
+          },
+          {
+            "id": "w1-iv-5a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Bou 17-18"
+          },
+          {
+            "id": "w1-iv-5a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Raš 9-10"
+          },
+          {
+            "id": "w1-iv-5a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-5a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Kop,Nov 9-10"
+          },
+          {
+            "id": "w1-iv-5a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Aula 19-20"
+          },
+          {
+            "id": "w1-iv-5a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Kop,Nov 5-6"
+          },
+          {
+            "id": "w1-iv-5a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Kop,Nov 7-8"
+          },
+          {
+            "id": "w1-iv-5a-2026-wed-0-3-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SDP Ber 11-14"
+          },
+          {
+            "id": "w1-iv-5a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PPČ Kop,Nov TV - SŠ . 11-12"
+          },
+          {
+            "id": "w1-iv-5a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Kop,Nov úplovna - SŠ 11-12"
+          },
+          {
+            "id": "w1-iv-5a-2026-thu-0-1-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Raš 11-12"
+          },
+          {
+            "id": "w1-iv-5a-2026-thu-2-3-13",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Nok,Jed . 9-10"
+          },
+          {
+            "id": "w1-iv-5a-2026-thu-4-5-14",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 21-22"
+          },
+          {
+            "id": "w1-iv-5a-2026-thu-7-8-15",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok 11-12"
+          },
+          {
+            "id": "w1-iv-5a-2026-fri-0-3-16",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KPE Nok 13-16"
+          },
+          {
+            "id": "w1-iv-5a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 19-20"
+          }
+        ],
+        "IV/6A/2026": [
+          {
+            "id": "w1-iv-6a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Han,Bit Hloubětín 7-12"
+          },
+          {
+            "id": "w1-iv-6a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok,Jed . 9-10"
+          },
+          {
+            "id": "w1-iv-6a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SJP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-6a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Aula 19-20"
+          },
+          {
+            "id": "w1-iv-6a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš 9-10"
+          },
+          {
+            "id": "w1-iv-6a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Han,Bit 9-10"
+          },
+          {
+            "id": "w1-iv-6a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Liš 11-12"
+          },
+          {
+            "id": "w1-iv-6a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "MBP Mar,Flx 1-2"
+          },
+          {
+            "id": "w1-iv-6a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš 13-14"
+          },
+          {
+            "id": "w1-iv-6a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Han,Bit 11-12"
+          },
+          {
+            "id": "w1-iv-6a-2026-thu-0-3-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Han,Jad 5-8"
+          },
+          {
+            "id": "w1-iv-6a-2026-thu-4-5-12",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 21-22"
+          },
+          {
+            "id": "w1-iv-6a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Han,Bit úplovna - SŠ 13-14"
+          },
+          {
+            "id": "w1-iv-6a-2026-fri-0-1-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "ŘSV Syc 1-2"
+          },
+          {
+            "id": "w1-iv-6a-2026-fri-2-3-15",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Uhe 17-18"
+          },
+          {
+            "id": "w1-iv-6a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš,Raš 016, 029 . 15-16"
+          }
+        ],
+        "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [
+          {
+            "id": "w1-zop-v-5a-2027-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "Nástup čety Uze"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Bit,Knt 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Lia,Maz 028, 017 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Šmo,Bit 3-4"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Mak 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Koš 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Při 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Maz 028, 017 3-4"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 3-4"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-thu-0-5-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šmo,Bit Areál Suchý nácvik 1-6"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-thu-7-8-12",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PPZ Šmo,Bit Areál Suchý nácvik 7-8"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-fri-0-1-13",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šmo,Bit 5-6"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-fri-2-3-14",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Jan 1-2"
+          },
+          {
+            "id": "w1-zop-v-5a-2027-fri-4-5-15",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Mak 3-4"
+          }
+        ],
+        "TECC AB-26A": [],
+        "TECC LE-5A": [],
+        "TECC LE-6A": [],
+        "SZZ-3A": [],
+        "SZZ-4A": [],
+        "SZZ-5A": [],
+        "SZZ-6A": [],
+        "SZZ-7A": [],
+        "PSZ-18A": [],
+        "IS ETŘ-Z-12A": [],
+        "VZOČ-10A": []
+      }
+    },
+    {
+      "id": "2",
+      "label": "Týden 2",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-15",
+      "days": [
+        {
+          "id": "mon",
+          "date": "2027-01-11"
+        },
+        {
+          "id": "tue",
+          "date": "2027-01-12"
+        },
+        {
+          "id": "wed",
+          "date": "2027-01-13"
+        },
+        {
+          "id": "thu",
+          "date": "2027-01-14"
+        },
+        {
+          "id": "fri",
+          "date": "2027-01-15"
+        }
+      ],
+      "schedules": {
+        "ZOP BS-3A": [
+          {
+            "id": "w2-zop-bs-3a-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Kou,Maz 017, 029 11-12"
+          },
+          {
+            "id": "w2-zop-bs-3a-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SDP Hab 1-4"
+          },
+          {
+            "id": "w2-zop-bs-3a-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul 9-10"
+          },
+          {
+            "id": "w2-zop-bs-3a-tue-0-5-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Bul 11-16"
+          },
+          {
+            "id": "w2-zop-bs-3a-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul,Raš 016, 029 PC 17-18"
+          },
+          {
+            "id": "w2-zop-bs-3a-wed-0-5-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čer odp. hod. 17-24 13-18"
+          },
+          {
+            "id": "w2-zop-bs-3a-wed-7-8-7",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čer odp. hod. 17-24 19-20"
+          },
+          {
+            "id": "w2-zop-bs-3a-thu-0-5-8",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SDP Hab . 5-10"
+          },
+          {
+            "id": "w2-zop-bs-3a-thu-7-8-9",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Hab . 11-12"
+          },
+          {
+            "id": "w2-zop-bs-3a-fri-0-1-10",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Čer 21-22"
+          },
+          {
+            "id": "w2-zop-bs-3a-fri-2-3-11",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Bul,Kas S33 . 19-20"
+          },
+          {
+            "id": "w2-zop-bs-3a-fri-4-5-12",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Čer 23-24"
+          }
+        ],
+        "I/1A/2026": [],
+        "I/2A/2026": [],
+        "I/3A/2026": [],
+        "I/4A/2026": [],
+        "I/5A/2026": [],
+        "II/1A/2026": [
+          {
+            "id": "w2-ii-1a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vys 17-22"
+          },
+          {
+            "id": "w2-ii-1a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vys 23-24"
+          },
+          {
+            "id": "w2-ii-1a-2026-tue-0-5-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SDP Ber . 5-10"
+          },
+          {
+            "id": "w2-ii-1a-2026-tue-7-8-4",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Ber . 11-12"
+          },
+          {
+            "id": "w2-ii-1a-2026-wed-0-3-5",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Liš 3-6"
+          },
+          {
+            "id": "w2-ii-1a-2026-wed-4-5-6",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš S33 . 7-8"
+          },
+          {
+            "id": "w2-ii-1a-2026-wed-7-8-7",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Liš 9-10"
+          },
+          {
+            "id": "w2-ii-1a-2026-thu-0-5-8",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Liš 11-16"
+          },
+          {
+            "id": "w2-ii-1a-2026-thu-7-8-9",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Liš S33 PC 17-18"
+          },
+          {
+            "id": "w2-ii-1a-2026-fri-0-3-10",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Jar vyhodnocení 17-20"
+          },
+          {
+            "id": "w2-ii-1a-2026-fri-4-5-11",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš,Jar S33 . 19-20"
+          }
+        ],
+        "II/2A/2026": [
+          {
+            "id": "w2-ii-2a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Koš 9-14"
+          },
+          {
+            "id": "w2-ii-2a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš S33 15-16"
+          },
+          {
+            "id": "w2-ii-2a-2026-tue-0-5-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čep S33 . 27-32"
+          },
+          {
+            "id": "w2-ii-2a-2026-tue-7-8-4",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep S33 . 33-34"
+          },
+          {
+            "id": "w2-ii-2a-2026-wed-0-1-5",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Kas,Bou . 1-2"
+          },
+          {
+            "id": "w2-ii-2a-2026-wed-2-5-6",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Kas,Bou 425, 6A - PC . 3-6"
+          },
+          {
+            "id": "w2-ii-2a-2026-wed-7-8-7",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas,Bou 425, 6A - PC . 7-8"
+          },
+          {
+            "id": "w2-ii-2a-2026-thu-0-1-8",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Kas,Bou . 9-10"
+          },
+          {
+            "id": "w2-ii-2a-2026-thu-2-5-9",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Kas,Bou 425, 6A - PC . 11-14"
+          },
+          {
+            "id": "w2-ii-2a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas,Bou 423, 425 - U1 . 15-16"
+          },
+          {
+            "id": "w2-ii-2a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Koš . 17-18"
+          },
+          {
+            "id": "w2-ii-2a-2026-fri-2-3-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Maz,Kou 017, 029 . 35-36"
+          },
+          {
+            "id": "w2-ii-2a-2026-fri-4-5-13",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Koš,Kas 016, 017 . 19-20"
+          }
+        ],
+        "II/3A/2026": [
+          {
+            "id": "w2-ii-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Šiz,Jar . 1-2"
+          },
+          {
+            "id": "w2-ii-3a-2026-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Šiz,Jar 425, 6A - PC . 3-6"
+          },
+          {
+            "id": "w2-ii-3a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz,Jar 425, 6A - PC . 7-8"
+          },
+          {
+            "id": "w2-ii-3a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Šiz,Jar . 9-10"
+          },
+          {
+            "id": "w2-ii-3a-2026-tue-2-5-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Šiz,Jar 425, 6A - PC . 11-14"
+          },
+          {
+            "id": "w2-ii-3a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz,Jar 425, 6A - PC . 15-16"
+          },
+          {
+            "id": "w2-ii-3a-2026-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Jan 17-22"
+          },
+          {
+            "id": "w2-ii-3a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Jan 23-24"
+          },
+          {
+            "id": "w2-ii-3a-2026-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Raš 11-16"
+          },
+          {
+            "id": "w2-ii-3a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Raš 016, 028 . 17-18"
+          },
+          {
+            "id": "w2-ii-3a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Raš,Šiz S33 . 19-20"
+          },
+          {
+            "id": "w2-ii-3a-2026-fri-2-5-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Šiz vyhodnocení 17-20"
+          }
+        ],
+        "II/4A/2026": [
+          {
+            "id": "w2-ii-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul 9-10"
+          },
+          {
+            "id": "w2-ii-4a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Bul,Kas 016, 029 11-12"
+          },
+          {
+            "id": "w2-ii-4a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Kou,Jav 016, 029 19-20"
+          },
+          {
+            "id": "w2-ii-4a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vod 21-22"
+          },
+          {
+            "id": "w2-ii-4a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vod 028, 017 . 23-28"
+          },
+          {
+            "id": "w2-ii-4a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vod 028, 017 . 29-30"
+          },
+          {
+            "id": "w2-ii-4a-2026-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Bul . 13-18"
+          },
+          {
+            "id": "w2-ii-4a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul S33 . 19-20"
+          },
+          {
+            "id": "w2-ii-4a-2026-thu-0-1-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Vod . 31-32"
+          },
+          {
+            "id": "w2-ii-4a-2026-thu-2-3-10",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Kou,Jav 016, 029 . 33-34"
+          },
+          {
+            "id": "w2-ii-4a-2026-thu-4-5-11",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul . 21-22"
+          },
+          {
+            "id": "w2-ii-4a-2026-thu-7-8-12",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vod . 35-36"
+          },
+          {
+            "id": "w2-ii-4a-2026-fri-0-3-13",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Vod,Nok . 37-40"
+          },
+          {
+            "id": "w2-ii-4a-2026-fri-4-5-14",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Vod 425, 6A - PC . 41-42"
+          }
+        ],
+        "III/1A/2026": [
+          {
+            "id": "w2-iii-1a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čep . 87-92"
+          },
+          {
+            "id": "w2-iii-1a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep 028, 017 . 93-94"
+          },
+          {
+            "id": "w2-iii-1a-2026-tue-0-5-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZDP Šmo,Han 1-6"
+          },
+          {
+            "id": "w2-iii-1a-2026-tue-7-8-4",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZDP Šmo,Han 7-8"
+          },
+          {
+            "id": "w2-iii-1a-2026-wed-0-5-5",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZDP Šmo,Han 9-14"
+          },
+          {
+            "id": "w2-iii-1a-2026-wed-7-8-6",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZDP Šmo,Han 15-16"
+          },
+          {
+            "id": "w2-iii-1a-2026-thu-0-5-7",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZDP Šmo,Han 17-22"
+          },
+          {
+            "id": "w2-iii-1a-2026-thu-7-8-8",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZDP Šmo,Han 23-24"
+          },
+          {
+            "id": "w2-iii-1a-2026-fri-0-3-9",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Šmo,Han 29-32"
+          },
+          {
+            "id": "w2-iii-1a-2026-fri-4-5-10",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul 53-54"
+          }
+        ],
+        "III/2A/2026": [
+          {
+            "id": "w2-iii-2a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed krizová komunikace 37-38"
+          },
+          {
+            "id": "w2-iii-2a-2026-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KPE Jed,Nok krizová komunikace 39-42"
+          },
+          {
+            "id": "w2-iii-2a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Jed,Nok krizová komunikace 43-44"
+          },
+          {
+            "id": "w2-iii-2a-2026-tue-0-5-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Hul,Šen Kladno 49-54"
+          },
+          {
+            "id": "w2-iii-2a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac 51-52"
+          },
+          {
+            "id": "w2-iii-2a-2026-wed-0-1-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac . 53-54"
+          },
+          {
+            "id": "w2-iii-2a-2026-wed-2-3-7",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Kac . 23-24"
+          },
+          {
+            "id": "w2-iii-2a-2026-wed-4-5-8",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe . 81-82"
+          },
+          {
+            "id": "w2-iii-2a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Kar zákon o zbraních a střelivu (externista) 87-88"
+          },
+          {
+            "id": "w2-iii-2a-2026-thu-0-5-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SCP Čer přednáška SCP 3-8"
+          },
+          {
+            "id": "w2-iii-2a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Hul,Šen úplovna - SŠ 51-52"
+          },
+          {
+            "id": "w2-iii-2a-2026-fri-0-1-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac 55-56"
+          },
+          {
+            "id": "w2-iii-2a-2026-fri-2-3-13",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 53-54"
+          },
+          {
+            "id": "w2-iii-2a-2026-fri-4-5-14",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe . 83-84"
+          }
+        ],
+        "III/3A/2026": [
+          {
+            "id": "w2-iii-3a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Bou 73-76"
+          },
+          {
+            "id": "w2-iii-3a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot 49-50"
+          },
+          {
+            "id": "w2-iii-3a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PPČ Váv,Sot TV - SŠ . 13-14"
+          },
+          {
+            "id": "w2-iii-3a-2026-tue-0-3-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Jan . 87-90"
+          },
+          {
+            "id": "w2-iii-3a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Jan 016, 029 . 91-92"
+          },
+          {
+            "id": "w2-iii-3a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Jan . 93-94"
+          },
+          {
+            "id": "w2-iii-3a-2026-wed-0-3-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Váv,Sot 25-28"
+          },
+          {
+            "id": "w2-iii-3a-2026-wed-4-5-8",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot 51-52"
+          },
+          {
+            "id": "w2-iii-3a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 51-52"
+          },
+          {
+            "id": "w2-iii-3a-2026-thu-0-5-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Váv,Sot Kladno 49-54"
+          },
+          {
+            "id": "w2-iii-3a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 53-54"
+          },
+          {
+            "id": "w2-iii-3a-2026-fri-0-1-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou 77-78"
+          },
+          {
+            "id": "w2-iii-3a-2026-fri-2-3-13",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Vaš 57-58"
+          },
+          {
+            "id": "w2-iii-3a-2026-fri-4-5-14",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot 53-54"
+          }
+        ],
+        "III/4A/2026": [
+          {
+            "id": "w2-iii-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Syc 51-52"
+          },
+          {
+            "id": "w2-iii-4a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Kop,Nov 53-54"
+          },
+          {
+            "id": "w2-iii-4a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Kop,Nov 29-30"
+          },
+          {
+            "id": "w2-iii-4a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Kop,Nov 31-32"
+          },
+          {
+            "id": "w2-iii-4a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SCP Čer přednáška SCP 3-8"
+          },
+          {
+            "id": "w2-iii-4a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Syc . 53-54"
+          },
+          {
+            "id": "w2-iii-4a-2026-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Kop,Nov Kladno 55-60"
+          },
+          {
+            "id": "w2-iii-4a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Jar 75-76"
+          },
+          {
+            "id": "w2-iii-4a-2026-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PRA Jar RADIKALIZACE - přednáška externista 77-82"
+          },
+          {
+            "id": "w2-iii-4a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Jar RADIKALIZACE - přednáška externista 83-84"
+          },
+          {
+            "id": "w2-iii-4a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Kop,Nov 55-56"
+          },
+          {
+            "id": "w2-iii-4a-2026-fri-2-3-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Raš 016, 028 . 55-56"
+          },
+          {
+            "id": "w2-iii-4a-2026-fri-4-5-13",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "ŘSV Syc . 21-22"
+          }
+        ],
+        "IV/1A/2026": [
+          {
+            "id": "w2-iv-1a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šaf,Jad Kladno 19-24"
+          },
+          {
+            "id": "w2-iv-1a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 25-26"
+          },
+          {
+            "id": "w2-iv-1a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Dou 15-16"
+          },
+          {
+            "id": "w2-iv-1a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "MBP Mar,Flx 1-2"
+          },
+          {
+            "id": "w2-iv-1a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Šaf,Jad 9-10"
+          },
+          {
+            "id": "w2-iv-1a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Dou 17-18"
+          },
+          {
+            "id": "w2-iv-1a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Šiz 17-18"
+          },
+          {
+            "id": "w2-iv-1a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Šaf,Jad 11-12"
+          },
+          {
+            "id": "w2-iv-1a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Šaf,Jad 5-6"
+          },
+          {
+            "id": "w2-iv-1a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Šaf,Jad 7-8"
+          },
+          {
+            "id": "w2-iv-1a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Šiz 19-20"
+          },
+          {
+            "id": "w2-iv-1a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Šaf,Jad 13-14"
+          },
+          {
+            "id": "w2-iv-1a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 27-28"
+          },
+          {
+            "id": "w2-iv-1a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz 21-22"
+          },
+          {
+            "id": "w2-iv-1a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 29-30"
+          },
+          {
+            "id": "w2-iv-1a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Koš 425, 6A - PC . 15-16"
+          },
+          {
+            "id": "w2-iv-1a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Maz 028, 017 21-22"
+          }
+        ],
+        "IV/2A/2026": [
+          {
+            "id": "w2-iv-2a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Šmo,Knt 1-4"
+          },
+          {
+            "id": "w2-iv-2a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul S33 . 15-16"
+          },
+          {
+            "id": "w2-iv-2a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 25-26"
+          },
+          {
+            "id": "w2-iv-2a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 17-18"
+          },
+          {
+            "id": "w2-iv-2a-2026-tue-2-3-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Knt,Jad 11-12"
+          },
+          {
+            "id": "w2-iv-2a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Hab 19-20"
+          },
+          {
+            "id": "w2-iv-2a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-2a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Knt,Jad 13-14"
+          },
+          {
+            "id": "w2-iv-2a-2026-wed-2-3-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SJP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-2a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 5-6"
+          },
+          {
+            "id": "w2-iv-2a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ŘSV Hab 1-2"
+          },
+          {
+            "id": "w2-iv-2a-2026-thu-0-1-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul 17-18"
+          },
+          {
+            "id": "w2-iv-2a-2026-thu-2-3-13",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Nok 7-8"
+          },
+          {
+            "id": "w2-iv-2a-2026-thu-4-5-14",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 27-28"
+          },
+          {
+            "id": "w2-iv-2a-2026-thu-7-8-15",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul 19-20"
+          },
+          {
+            "id": "w2-iv-2a-2026-fri-0-1-16",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 29-30"
+          },
+          {
+            "id": "w2-iv-2a-2026-fri-2-5-17",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Bou 25-28"
+          }
+        ],
+        "IV/3A/2026": [
+          {
+            "id": "w2-iv-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Hul,Šen 7-8"
+          },
+          {
+            "id": "w2-iv-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "MBP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš 19-20"
+          },
+          {
+            "id": "w2-iv-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 25-26"
+          },
+          {
+            "id": "w2-iv-3a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SJP Mar,Flx 1-2"
+          },
+          {
+            "id": "w2-iv-3a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Maz 016, 029 17-18"
+          },
+          {
+            "id": "w2-iv-3a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok 7-8"
+          },
+          {
+            "id": "w2-iv-3a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Hul,Šen 9-10"
+          },
+          {
+            "id": "w2-iv-3a-2026-wed-0-5-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Hul,Šen Hloubětín 13-18"
+          },
+          {
+            "id": "w2-iv-3a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Maz 017, 029 19-20"
+          },
+          {
+            "id": "w2-iv-3a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Hul,Šen 11-12"
+          },
+          {
+            "id": "w2-iv-3a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Tax 17-18"
+          },
+          {
+            "id": "w2-iv-3a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Aula 27-28"
+          },
+          {
+            "id": "w2-iv-3a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Maz 017, 029 21-22"
+          },
+          {
+            "id": "w2-iv-3a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 29-30"
+          },
+          {
+            "id": "w2-iv-3a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Liš 21-22"
+          },
+          {
+            "id": "w2-iv-3a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Tax 19-20"
+          }
+        ],
+        "IV/4A/2026": [
+          {
+            "id": "w2-iv-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Kas 23-24"
+          },
+          {
+            "id": "w2-iv-4a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Kac 11-12"
+          },
+          {
+            "id": "w2-iv-4a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-4a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas 25-26"
+          },
+          {
+            "id": "w2-iv-4a-2026-tue-0-3-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Váv,Sot 9-12"
+          },
+          {
+            "id": "w2-iv-4a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 5-6"
+          },
+          {
+            "id": "w2-iv-4a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 23-24"
+          },
+          {
+            "id": "w2-iv-4a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed,Nok . 9-10"
+          },
+          {
+            "id": "w2-iv-4a-2026-wed-2-3-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Jed 11-12"
+          },
+          {
+            "id": "w2-iv-4a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Jav 016, 028 17-18"
+          },
+          {
+            "id": "w2-iv-4a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Váv,Sot úplovna - SŠ 11-12"
+          },
+          {
+            "id": "w2-iv-4a-2026-thu-0-1-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac 13-14"
+          },
+          {
+            "id": "w2-iv-4a-2026-thu-2-3-13",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SJP Mar,Flx 1-2"
+          },
+          {
+            "id": "w2-iv-4a-2026-thu-4-5-14",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Jav 016, 028 19-20"
+          },
+          {
+            "id": "w2-iv-4a-2026-thu-7-8-15",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Váv,Sot 13-14"
+          },
+          {
+            "id": "w2-iv-4a-2026-fri-0-1-16",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul 19-20"
+          },
+          {
+            "id": "w2-iv-4a-2026-fri-2-3-17",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SJP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-4a-2026-fri-4-5-18",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 7-8"
+          }
+        ],
+        "IV/5A/2026": [
+          {
+            "id": "w2-iv-5a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SJP Mar,Flx 1-2"
+          },
+          {
+            "id": "w2-iv-5a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Raš 13-14"
+          },
+          {
+            "id": "w2-iv-5a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 21-22"
+          },
+          {
+            "id": "w2-iv-5a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou 23-24"
+          },
+          {
+            "id": "w2-iv-5a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Kop,Nov Hloubětín 7-12"
+          },
+          {
+            "id": "w2-iv-5a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 23-24"
+          },
+          {
+            "id": "w2-iv-5a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Raš S33 . 15-16"
+          },
+          {
+            "id": "w2-iv-5a-2026-wed-2-5-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KRI Raš 17-20"
+          },
+          {
+            "id": "w2-iv-5a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Kop,Nov 13-14"
+          },
+          {
+            "id": "w2-iv-5a-2026-thu-0-3-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Kop,Nov 9-12"
+          },
+          {
+            "id": "w2-iv-5a-2026-thu-4-5-11",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Kop,Nov 15-16"
+          },
+          {
+            "id": "w2-iv-5a-2026-thu-7-8-12",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok 17-18"
+          },
+          {
+            "id": "w2-iv-5a-2026-fri-0-1-13",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Ber 15-16"
+          },
+          {
+            "id": "w2-iv-5a-2026-fri-2-3-14",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Ber 1-2"
+          },
+          {
+            "id": "w2-iv-5a-2026-fri-4-5-15",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Raš 21-22"
+          }
+        ],
+        "IV/6A/2026": [
+          {
+            "id": "w2-iv-6a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Han,Bit Hloubětín 13-18"
+          },
+          {
+            "id": "w2-iv-6a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Jav 016, 029 13-14"
+          },
+          {
+            "id": "w2-iv-6a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Bit,Jad 15-16"
+          },
+          {
+            "id": "w2-iv-6a-2026-tue-2-5-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KRI Liš 17-20"
+          },
+          {
+            "id": "w2-iv-6a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 23-24"
+          },
+          {
+            "id": "w2-iv-6a-2026-wed-0-1-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 15-16"
+          },
+          {
+            "id": "w2-iv-6a-2026-wed-2-5-7",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KPE Nok 11-14"
+          },
+          {
+            "id": "w2-iv-6a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-6a-2026-thu-0-3-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SDP Syc 11-14"
+          },
+          {
+            "id": "w2-iv-6a-2026-thu-4-5-10",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SJP Mar,Flx 3-4"
+          },
+          {
+            "id": "w2-iv-6a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 5-6"
+          },
+          {
+            "id": "w2-iv-6a-2026-fri-0-1-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 17-18"
+          },
+          {
+            "id": "w2-iv-6a-2026-fri-2-3-13",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Syc 15-16"
+          },
+          {
+            "id": "w2-iv-6a-2026-fri-4-5-14",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok 15-16"
+          }
+        ],
+        "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [
+          {
+            "id": "w2-zop-v-5a-2027-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Jan 3-4"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Lia,Maz 028, 017 5-6"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Jan 5-6"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Šmo,Bit 7-8"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed 3-4"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Koš 5-6"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Mak 5-6"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Při 3-4"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-wed-0-1-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Koš 7-8"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-wed-2-3-10",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Lia,Maz 028, 017 7-8"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-wed-4-5-11",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Při 5-6"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-wed-7-8-12",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Jed 5-6"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-thu-0-1-13",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Lia,Maz 028, 017 9-10"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-thu-2-3-14",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Jan 7-8"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-thu-4-5-15",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Mak . 7-8"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-thu-7-8-16",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Mak . 9-10"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-fri-0-1-17",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Při 7-8"
+          },
+          {
+            "id": "w2-zop-v-5a-2027-fri-2-5-18",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SPP Jan 9-12"
+          }
+        ],
+        "TECC AB-26A": [],
+        "TECC LE-5A": [],
+        "TECC LE-6A": [],
+        "SZZ-3A": [],
+        "SZZ-4A": [],
+        "SZZ-5A": [],
+        "SZZ-6A": [],
+        "SZZ-7A": [],
+        "PSZ-18A": [],
+        "IS ETŘ-Z-12A": [],
+        "VZOČ-10A": []
+      }
+    },
+    {
+      "id": "3",
+      "label": "Týden 3",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-22",
+      "days": [
+        {
+          "id": "mon",
+          "date": "2027-01-18"
+        },
+        {
+          "id": "tue",
+          "date": "2027-01-19"
+        },
+        {
+          "id": "wed",
+          "date": "2027-01-20"
+        },
+        {
+          "id": "thu",
+          "date": "2027-01-21"
+        },
+        {
+          "id": "fri",
+          "date": "2027-01-22"
+        }
+      ],
+      "schedules": {
+        "ZOP BS-3A": [
+          {
+            "id": "w3-zop-bs-3a-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Bul,Kas . 21-24"
+          },
+          {
+            "id": "w3-zop-bs-3a-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul,Kas S33 . 25-26"
+          },
+          {
+            "id": "w3-zop-bs-3a-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul 27-28"
+          },
+          {
+            "id": "w3-zop-bs-3a-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Čer . 25-26"
+          },
+          {
+            "id": "w3-zop-bs-3a-tue-2-5-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KRI Bul 29-32"
+          },
+          {
+            "id": "w3-zop-bs-3a-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul S33 . 33-34"
+          },
+          {
+            "id": "w3-zop-bs-3a-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Čer 425, 6A - PC . 27-32"
+          },
+          {
+            "id": "w3-zop-bs-3a-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čer 425, 6A - PC . 33-34"
+          },
+          {
+            "id": "w3-zop-bs-3a-thu-0-3-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Čer,Jed . 35-38"
+          },
+          {
+            "id": "w3-zop-bs-3a-thu-4-5-10",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Čer 425, 6A - PC . 39-40"
+          },
+          {
+            "id": "w3-zop-bs-3a-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "Vzdělávací centrum nácvik - vyřazení 13:00 hod."
+          },
+          {
+            "id": "w3-zop-bs-3a-fri-0-1-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Čer 425, 6A - PC . 41-42"
+          },
+          {
+            "id": "w3-zop-bs-3a-fri-2-3-13",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Maz,Kou 017, 029 . 43-44"
+          }
+        ],
+        "I/1A/2026": [],
+        "I/2A/2026": [],
+        "I/3A/2026": [],
+        "I/4A/2026": [],
+        "I/5A/2026": [],
+        "II/1A/2026": [
+          {
+            "id": "w3-ii-1a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vys 016, 029 . 25-30"
+          },
+          {
+            "id": "w3-ii-1a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vys 016, 029 . 31-32"
+          },
+          {
+            "id": "w3-ii-1a-2026-tue-0-3-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Liš,Jar . 21-24"
+          },
+          {
+            "id": "w3-ii-1a-2026-tue-4-5-4",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš,Jar S33 . 25-26"
+          },
+          {
+            "id": "w3-ii-1a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vys . 33-34"
+          },
+          {
+            "id": "w3-ii-1a-2026-wed-0-5-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Liš 27-32"
+          },
+          {
+            "id": "w3-ii-1a-2026-wed-7-8-7",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Liš S33 . 33-34"
+          },
+          {
+            "id": "w3-ii-1a-2026-thu-0-3-8",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Vys,Nok . 35-38"
+          },
+          {
+            "id": "w3-ii-1a-2026-thu-4-5-9",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Vys 016, 017 . 39-40"
+          },
+          {
+            "id": "w3-ii-1a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Maz,Lia 028, 017 PC 41-42"
+          },
+          {
+            "id": "w3-ii-1a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Vys S33 PC 43-44"
+          },
+          {
+            "id": "w3-ii-1a-2026-fri-2-3-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "Vzdělávací centrum nácvik - vyřazení"
+          }
+        ],
+        "II/2A/2026": [
+          {
+            "id": "w3-ii-2a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Čep,Nok . 37-40"
+          },
+          {
+            "id": "w3-ii-2a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Čep 028, 017 . 41-42"
+          },
+          {
+            "id": "w3-ii-2a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Čep 028, 017 . 43-44"
+          },
+          {
+            "id": "w3-ii-2a-2026-tue-0-5-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SDP Ber . 5-10"
+          },
+          {
+            "id": "w3-ii-2a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Ber . 11-12"
+          },
+          {
+            "id": "w3-ii-2a-2026-wed-0-3-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Koš,Kas . 21-24"
+          },
+          {
+            "id": "w3-ii-2a-2026-wed-4-5-7",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Koš,Kas S33 . 25-26"
+          },
+          {
+            "id": "w3-ii-2a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 27-28"
+          },
+          {
+            "id": "w3-ii-2a-2026-thu-0-3-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Koš 29-32"
+          },
+          {
+            "id": "w3-ii-2a-2026-thu-4-5-10",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Koš S33 PC 33-34"
+          },
+          {
+            "id": "w3-ii-2a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "Vzdělávací centrum nácvik - vyřazení 13:00 hod."
+          },
+          {
+            "id": "w3-ii-2a-2026-fri-0-3-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Kas vyhodnocení 17-20"
+          }
+        ],
+        "II/3A/2026": [
+          {
+            "id": "w3-ii-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Jan . 25-26"
+          },
+          {
+            "id": "w3-ii-3a-2026-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KRI Raš,Šiz . 21-24"
+          },
+          {
+            "id": "w3-ii-3a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Raš,Šiz S33 . 25-26"
+          },
+          {
+            "id": "w3-ii-3a-2026-tue-0-5-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Jan 016, 017 . 27-32"
+          },
+          {
+            "id": "w3-ii-3a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Jan 016, 017 . 33-34"
+          },
+          {
+            "id": "w3-ii-3a-2026-wed-0-3-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Jan,Nok . 35-38"
+          },
+          {
+            "id": "w3-ii-3a-2026-wed-4-5-7",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Jan,Nok 028, 017 . 39-40"
+          },
+          {
+            "id": "w3-ii-3a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Jan 016, 017 . 41-42"
+          },
+          {
+            "id": "w3-ii-3a-2026-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "KRI Raš 27-32"
+          },
+          {
+            "id": "w3-ii-3a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Raš S33 . 33-34"
+          },
+          {
+            "id": "w3-ii-3a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Lia,Maz 028, 017 PC 43-44"
+          },
+          {
+            "id": "w3-ii-3a-2026-fri-2-3-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "Vzdělávací centrum nácvik - vyřazení"
+          }
+        ],
+        "II/4A/2026": [
+          {
+            "id": "w3-ii-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou,Mak . 1-2"
+          },
+          {
+            "id": "w3-ii-4a-2026-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Bou,Mak 425, 6A - PC . 3-6"
+          },
+          {
+            "id": "w3-ii-4a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou,Mak 423, 425 - U1 . 7-8"
+          },
+          {
+            "id": "w3-ii-4a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou,Mak . 9-10"
+          },
+          {
+            "id": "w3-ii-4a-2026-tue-2-5-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "PRA Bou,Mak 425, 6A - PC . 11-14"
+          },
+          {
+            "id": "w3-ii-4a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou,Mak 425, 6A - PC . 15-16"
+          },
+          {
+            "id": "w3-ii-4a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Vod S33 . 43-44"
+          },
+          {
+            "id": "w3-ii-4a-2026-wed-2-5-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KRI Bul,Mak . 23-26"
+          },
+          {
+            "id": "w3-ii-4a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul,Mak 028, 029 . 27-28"
+          },
+          {
+            "id": "w3-ii-4a-2026-thu-0-3-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Bul 29-32"
+          },
+          {
+            "id": "w3-ii-4a-2026-thu-4-5-11",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul,Liš 028, 029 . 33-34"
+          },
+          {
+            "id": "w3-ii-4a-2026-thu-7-8-12",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "Vzdělávací centrum nácvik - vyřazení 13:00 hod."
+          },
+          {
+            "id": "w3-ii-4a-2026-fri-0-3-13",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Bou vyhodnocení 17-20"
+          }
+        ],
+        "III/1A/2026": [
+          {
+            "id": "w3-iii-1a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šmo,Han Kladno 55-60"
+          },
+          {
+            "id": "w3-iii-1a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SCP Čer 9-10"
+          },
+          {
+            "id": "w3-iii-1a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul S33 . 55-56"
+          },
+          {
+            "id": "w3-iii-1a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Šiz 75-76"
+          },
+          {
+            "id": "w3-iii-1a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Čep zákon o zbraních a střelivu (externista) 95-96"
+          },
+          {
+            "id": "w3-iii-1a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Šmo,Han 47-48"
+          },
+          {
+            "id": "w3-iii-1a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šmo,Knt 49-50"
+          },
+          {
+            "id": "w3-iii-1a-2026-wed-2-5-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SPP Čep . 97-100"
+          },
+          {
+            "id": "w3-iii-1a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Dou 51-52"
+          },
+          {
+            "id": "w3-iii-1a-2026-thu-0-5-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PRA Šiz RADIKALIZACE - přednáška externista 77-82"
+          },
+          {
+            "id": "w3-iii-1a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz RADIKALIZACE - přednáška externista 83-84"
+          },
+          {
+            "id": "w3-iii-1a-2026-fri-0-3-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Bul . 57-60"
+          },
+          {
+            "id": "w3-iii-1a-2026-fri-4-5-13",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Bul S33 . 61-62"
+          }
+        ],
+        "III/2A/2026": [
+          {
+            "id": "w3-iii-2a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Hul,Šen 29-32"
+          },
+          {
+            "id": "w3-iii-2a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe . 85-86"
+          },
+          {
+            "id": "w3-iii-2a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac 57-58"
+          },
+          {
+            "id": "w3-iii-2a-2026-tue-0-5-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Kar . 89-94"
+          },
+          {
+            "id": "w3-iii-2a-2026-tue-7-8-5",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Kar 028, 029 . 95-96"
+          },
+          {
+            "id": "w3-iii-2a-2026-wed-0-3-6",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Hul,Šen 33-36"
+          },
+          {
+            "id": "w3-iii-2a-2026-wed-4-5-7",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Hul,Šen 55-56"
+          },
+          {
+            "id": "w3-iii-2a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac 59-60"
+          },
+          {
+            "id": "w3-iii-2a-2026-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Hul,Šen Kladno 55-60"
+          },
+          {
+            "id": "w3-iii-2a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SCP Čer 9-10"
+          },
+          {
+            "id": "w3-iii-2a-2026-fri-0-3-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Liš 45-48"
+          },
+          {
+            "id": "w3-iii-2a-2026-fri-4-5-12",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš 028, 029 . 49-50"
+          }
+        ],
+        "III/3A/2026": [
+          {
+            "id": "w3-iii-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Koš S33 . 55-56"
+          },
+          {
+            "id": "w3-iii-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SCP Čer 7-8"
+          },
+          {
+            "id": "w3-iii-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Váv,Sot 29-30"
+          },
+          {
+            "id": "w3-iii-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Váv,Sot 31-32"
+          },
+          {
+            "id": "w3-iii-3a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Váv,Sot Kladno 55-60"
+          },
+          {
+            "id": "w3-iii-3a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SCP Čer 9-10"
+          },
+          {
+            "id": "w3-iii-3a-2026-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PRA Bou Korupce 79-84"
+          },
+          {
+            "id": "w3-iii-3a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou,Nok Korupce 85-86"
+          },
+          {
+            "id": "w3-iii-3a-2026-thu-0-3-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Váv,Sot 33-36"
+          },
+          {
+            "id": "w3-iii-3a-2026-thu-4-5-10",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SPP Jan zákon o zbraních a střelivu (externista) 95-96"
+          },
+          {
+            "id": "w3-iii-3a-2026-thu-7-8-11",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Váv,Sot 55-56"
+          },
+          {
+            "id": "w3-iii-3a-2026-fri-0-3-12",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Koš . 57-60"
+          },
+          {
+            "id": "w3-iii-3a-2026-fri-4-5-13",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Koš 016, 017 . 61-62"
+          }
+        ],
+        "III/4A/2026": [
+          {
+            "id": "w3-iii-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Jar . 85-86"
+          },
+          {
+            "id": "w3-iii-4a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Jar S33 . 87-88"
+          },
+          {
+            "id": "w3-iii-4a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Jar . 89-90"
+          },
+          {
+            "id": "w3-iii-4a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Syc 55-56"
+          },
+          {
+            "id": "w3-iii-4a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZDP Kop,Nov 1-6"
+          },
+          {
+            "id": "w3-iii-4a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZDP Kop,Nov 7-8"
+          },
+          {
+            "id": "w3-iii-4a-2026-wed-0-5-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZDP Kop,Nov 9-14"
+          },
+          {
+            "id": "w3-iii-4a-2026-wed-7-8-8",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZDP Kop,Nov 15-16"
+          },
+          {
+            "id": "w3-iii-4a-2026-thu-0-5-9",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZDP Kop,Nov 17-22"
+          },
+          {
+            "id": "w3-iii-4a-2026-thu-7-8-10",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZDP Kop,Nov 23-24"
+          },
+          {
+            "id": "w3-iii-4a-2026-fri-0-1-11",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed 45-46"
+          },
+          {
+            "id": "w3-iii-4a-2026-fri-2-5-12",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SPP Vys . 89-92"
+          }
+        ],
+        "IV/1A/2026": [
+          {
+            "id": "w3-iv-1a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 31-32"
+          },
+          {
+            "id": "w3-iv-1a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Lia,Maz 028, 017 23-24"
+          },
+          {
+            "id": "w3-iv-1a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 3-4"
+          },
+          {
+            "id": "w3-iv-1a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 17-18"
+          },
+          {
+            "id": "w3-iv-1a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šaf,Jad 15-16"
+          },
+          {
+            "id": "w3-iv-1a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Dou 19-20"
+          },
+          {
+            "id": "w3-iv-1a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Šiz 23-24"
+          },
+          {
+            "id": "w3-iv-1a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Koš 19-20"
+          },
+          {
+            "id": "w3-iv-1a-2026-wed-0-1-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Lia,Maz 028, 017 25-26"
+          },
+          {
+            "id": "w3-iv-1a-2026-wed-2-3-10",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Jad,Knt 17-18"
+          },
+          {
+            "id": "w3-iv-1a-2026-wed-4-5-11",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SJP Mar,Flx 1-2"
+          },
+          {
+            "id": "w3-iv-1a-2026-wed-7-8-12",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz 25-26"
+          },
+          {
+            "id": "w3-iv-1a-2026-thu-0-1-13",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Lia,Maz 028, 017 27-28"
+          },
+          {
+            "id": "w3-iv-1a-2026-thu-2-3-14",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Dou 21-22"
+          },
+          {
+            "id": "w3-iv-1a-2026-thu-4-5-15",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-1a-2026-thu-7-8-16",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Šaf,Jad úplovna - SŠ 19-20"
+          },
+          {
+            "id": "w3-iv-1a-2026-fri-0-5-17",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PRA Šiz 27-32"
+          }
+        ],
+        "IV/2A/2026": [
+          {
+            "id": "w3-iv-2a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 31-32"
+          },
+          {
+            "id": "w3-iv-2a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Knt,Jad 15-16"
+          },
+          {
+            "id": "w3-iv-2a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok,Jed . 9-10"
+          },
+          {
+            "id": "w3-iv-2a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SJP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-2a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šmo,Knt Hloubětín 13-18"
+          },
+          {
+            "id": "w3-iv-2a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 7-8"
+          },
+          {
+            "id": "w3-iv-2a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KRI Bul 21-22"
+          },
+          {
+            "id": "w3-iv-2a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 016, 029 19-20"
+          },
+          {
+            "id": "w3-iv-2a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PPČ Šmo,Knt TV - SŠ . 11-12"
+          },
+          {
+            "id": "w3-iv-2a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Šmo,Knt 17-18"
+          },
+          {
+            "id": "w3-iv-2a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šmo,Knt 19-20"
+          },
+          {
+            "id": "w3-iv-2a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Bou 29-30"
+          },
+          {
+            "id": "w3-iv-2a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok 11-12"
+          },
+          {
+            "id": "w3-iv-2a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Bou 31-32"
+          },
+          {
+            "id": "w3-iv-2a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šmo,Knt 21-22"
+          },
+          {
+            "id": "w3-iv-2a-2026-fri-2-5-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "TPŘ Šmo,Knt 5-8"
+          }
+        ],
+        "IV/3A/2026": [
+          {
+            "id": "w3-iv-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 31-32"
+          },
+          {
+            "id": "w3-iv-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SJP Mar,Flx 3-4"
+          },
+          {
+            "id": "w3-iv-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Hul,Šen 13-14"
+          },
+          {
+            "id": "w3-iv-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Jar 17-18"
+          },
+          {
+            "id": "w3-iv-3a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Maz 028, 029 23-24"
+          },
+          {
+            "id": "w3-iv-3a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 15-16"
+          },
+          {
+            "id": "w3-iv-3a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Hul,Šen 9-10"
+          },
+          {
+            "id": "w3-iv-3a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Hul,Šen 11-12"
+          },
+          {
+            "id": "w3-iv-3a-2026-wed-0-5-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PRA Jar 19-24"
+          },
+          {
+            "id": "w3-iv-3a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Hul,Šen úplovna - SŠ 17-18"
+          },
+          {
+            "id": "w3-iv-3a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Jar 25-26"
+          },
+          {
+            "id": "w3-iv-3a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "MBP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-3a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Jar 27-28"
+          },
+          {
+            "id": "w3-iv-3a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Jar 29-30"
+          },
+          {
+            "id": "w3-iv-3a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Jar 31-32"
+          },
+          {
+            "id": "w3-iv-3a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Jar . 33-34"
+          },
+          {
+            "id": "w3-iv-3a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Jar,Kas 425, 6A - PC . 35-36"
+          }
+        ],
+        "IV/4A/2026": [
+          {
+            "id": "w3-iv-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Váv,Sot 15-16"
+          },
+          {
+            "id": "w3-iv-4a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Kac 1-2"
+          },
+          {
+            "id": "w3-iv-4a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Kac 15-16"
+          },
+          {
+            "id": "w3-iv-4a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Kas 27-28"
+          },
+          {
+            "id": "w3-iv-4a-2026-tue-0-3-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Kas 29-32"
+          },
+          {
+            "id": "w3-iv-4a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Jav 028, 029 21-22"
+          },
+          {
+            "id": "w3-iv-4a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 25-26"
+          },
+          {
+            "id": "w3-iv-4a-2026-wed-0-5-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Váv,Sot Hloubětín 13-18"
+          },
+          {
+            "id": "w3-iv-4a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 27-28"
+          },
+          {
+            "id": "w3-iv-4a-2026-thu-0-1-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Kas . 33-34"
+          },
+          {
+            "id": "w3-iv-4a-2026-thu-2-3-11",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Kas S33 . 35-36"
+          },
+          {
+            "id": "w3-iv-4a-2026-thu-4-5-12",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot 17-18"
+          },
+          {
+            "id": "w3-iv-4a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KRI Bul 21-22"
+          },
+          {
+            "id": "w3-iv-4a-2026-fri-0-1-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 29-30"
+          },
+          {
+            "id": "w3-iv-4a-2026-fri-2-3-15",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SJP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-4a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Kac 17-18"
+          }
+        ],
+        "IV/5A/2026": [
+          {
+            "id": "w3-iv-5a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Kop,Nov Hloubětín 13-18"
+          },
+          {
+            "id": "w3-iv-5a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok 19-20"
+          },
+          {
+            "id": "w3-iv-5a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SJP Mar,Flx 3-4"
+          },
+          {
+            "id": "w3-iv-5a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 028, 029 15-16"
+          },
+          {
+            "id": "w3-iv-5a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 3-4"
+          },
+          {
+            "id": "w3-iv-5a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 25-26"
+          },
+          {
+            "id": "w3-iv-5a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SJP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-5a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "MBP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-5a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Jav 016, 029 17-18"
+          },
+          {
+            "id": "w3-iv-5a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 27-28"
+          },
+          {
+            "id": "w3-iv-5a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Bou 25-26"
+          },
+          {
+            "id": "w3-iv-5a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 016, 029 19-20"
+          },
+          {
+            "id": "w3-iv-5a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 27-28"
+          },
+          {
+            "id": "w3-iv-5a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 7-8"
+          },
+          {
+            "id": "w3-iv-5a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 29-30"
+          },
+          {
+            "id": "w3-iv-5a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Kop,Nov 17-18"
+          },
+          {
+            "id": "w3-iv-5a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 29-30"
+          }
+        ],
+        "IV/6A/2026": [
+          {
+            "id": "w3-iv-6a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SDP Syc 17-20"
+          },
+          {
+            "id": "w3-iv-6a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš 21-22"
+          },
+          {
+            "id": "w3-iv-6a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Han,Bit 17-18"
+          },
+          {
+            "id": "w3-iv-6a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Syc 21-22"
+          },
+          {
+            "id": "w3-iv-6a-2026-tue-2-3-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PPČ Han,Bit TV - SŠ . 11-12"
+          },
+          {
+            "id": "w3-iv-6a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Han,Bit 19-20"
+          },
+          {
+            "id": "w3-iv-6a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 25-26"
+          },
+          {
+            "id": "w3-iv-6a-2026-wed-0-5-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Han,Bit Kladno 19-24"
+          },
+          {
+            "id": "w3-iv-6a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 27-28"
+          },
+          {
+            "id": "w3-iv-6a-2026-thu-0-1-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SJP Mar,Flx 5-6"
+          },
+          {
+            "id": "w3-iv-6a-2026-thu-2-3-11",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Han,Bit 21-22"
+          },
+          {
+            "id": "w3-iv-6a-2026-thu-4-5-12",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "TPŘ Han,Bit 9-10"
+          },
+          {
+            "id": "w3-iv-6a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "TPŘ Han,Bit 11-12"
+          },
+          {
+            "id": "w3-iv-6a-2026-fri-0-1-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 29-30"
+          },
+          {
+            "id": "w3-iv-6a-2026-fri-2-3-15",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Uhe 19-20"
+          },
+          {
+            "id": "w3-iv-6a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Han,Bit 23-24"
+          }
+        ],
+        "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
+        "TECC AB-26A": [],
+        "TECC LE-5A": [],
+        "TECC LE-6A": [],
+        "SZZ-3A": [],
+        "SZZ-4A": [],
+        "SZZ-5A": [],
+        "SZZ-6A": [],
+        "SZZ-7A": [],
+        "PSZ-18A": [],
+        "IS ETŘ-Z-12A": [],
+        "VZOČ-10A": []
+      }
+    },
+    {
+      "id": "4",
+      "label": "Týden 4",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-29",
+      "days": [
+        {
+          "id": "mon",
+          "date": "2027-01-25"
+        },
+        {
+          "id": "tue",
+          "date": "2027-01-26"
+        },
+        {
+          "id": "wed",
+          "date": "2027-01-27"
+        },
+        {
+          "id": "thu",
+          "date": "2027-01-28"
+        },
+        {
+          "id": "fri",
+          "date": "2027-01-29"
+        }
+      ],
+      "schedules": {
+        "ZOP BS-3A": [
+          {
+            "id": "w4-zop-bs-3a-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Čer,Jar,Bul,Kop,Nov,Dav,Maš,Maz,Jan,Pfa"
+          },
+          {
+            "id": "w4-zop-bs-3a-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Čer,Jar,Bul,Hul,Šen,Dav,Maš,Maz,Jan,Pfa"
+          },
+          {
+            "id": "w4-zop-bs-3a-wed-0-5-3",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Čer,Bou,Bul"
+          },
+          {
+            "id": "w4-zop-bs-3a-wed-7-8-4",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Čer,Bou,Bul"
+          },
+          {
+            "id": "w4-zop-bs-3a-thu-0-5-5",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Čer,Kas,Raš"
+          },
+          {
+            "id": "w4-zop-bs-3a-thu-7-8-6",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Čer,Kas,Raš"
+          },
+          {
+            "id": "w4-zop-bs-3a-fri-0-5-7",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "Vzdělávací centrum Slavnostní vyřazení"
+          }
+        ],
+        "I/1A/2026": [],
+        "I/2A/2026": [],
+        "I/3A/2026": [],
+        "I/4A/2026": [],
+        "I/5A/2026": [],
+        "II/1A/2026": [
+          {
+            "id": "w4-ii-1a-2026-tue-0-3-1",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "ZZK Vys,Jar,Liš,Váv,Sot,Jan,Pfa,Dav,Maz,Pyt"
+          },
+          {
+            "id": "w4-ii-1a-2026-tue-4-5-2",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "ZZK Vys,Jar,Liš,Nov,Knt,Jan,Pfa,Dav,Maz,Pyt"
+          },
+          {
+            "id": "w4-ii-1a-2026-tue-7-8-3",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Vys,Jar,Liš,Knt,Nov,Jan,Pfa,Dav,Maz,Pyt"
+          },
+          {
+            "id": "w4-ii-1a-2026-wed-0-5-4",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Vys,Jar,Liš,Šaf,Jad,Vod,Heř,Uze,Bun,Lia,Pyt"
+          },
+          {
+            "id": "w4-ii-1a-2026-wed-7-8-5",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Vys,Jar,Liš,Šaf,Jad,Vod,Heř,Uze,Bun,Lia,Pyt"
+          },
+          {
+            "id": "w4-ii-1a-2026-thu-0-5-6",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Vys,Jar,Liš,Šaf,Jad,Kar,Čep,Uze,Maš,Flx,Bun"
+          },
+          {
+            "id": "w4-ii-1a-2026-thu-7-8-7",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Vys,Jar,Liš,Šaf,Jad,Kar,Čep,Uze,Maš,Flx,Bun"
+          },
+          {
+            "id": "w4-ii-1a-2026-fri-0-5-8",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "Vzdělávací centrum Slavnostní vyřazení"
+          }
+        ],
+        "II/2A/2026": [
+          {
+            "id": "w4-ii-2a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Čep,Kas,Koš"
+          },
+          {
+            "id": "w4-ii-2a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Čep,Kas,Koš"
+          },
+          {
+            "id": "w4-ii-2a-2026-tue-0-5-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Čep,Kas,Koš"
+          },
+          {
+            "id": "w4-ii-2a-2026-tue-7-8-4",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Čep,Kas,Koš"
+          },
+          {
+            "id": "w4-ii-2a-2026-wed-0-5-5",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Čep,Kas,Koš"
+          },
+          {
+            "id": "w4-ii-2a-2026-wed-7-8-6",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Čep,Kas,Koš"
+          },
+          {
+            "id": "w4-ii-2a-2026-fri-0-5-7",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "Vzdělávací centrum Slavnostní vyřazení"
+          }
+        ],
+        "II/3A/2026": [
+          {
+            "id": "w4-ii-3a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Šiz,Raš,Kno"
+          },
+          {
+            "id": "w4-ii-3a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Šiz,Raš,Kno"
+          },
+          {
+            "id": "w4-ii-3a-2026-tue-0-5-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Šiz,Raš,Kno"
+          },
+          {
+            "id": "w4-ii-3a-2026-tue-7-8-4",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Šiz,Raš,Kno"
+          },
+          {
+            "id": "w4-ii-3a-2026-wed-0-5-5",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Šiz,Raš,Kno"
+          },
+          {
+            "id": "w4-ii-3a-2026-wed-7-8-6",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Šiz,Raš,Kno"
+          },
+          {
+            "id": "w4-ii-3a-2026-fri-0-5-7",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "Vzdělávací centrum Slavnostní vyřazení"
+          }
+        ],
+        "II/4A/2026": [
+          {
+            "id": "w4-ii-4a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Vod,Bou,Liš"
+          },
+          {
+            "id": "w4-ii-4a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Vod,Bou,Liš"
+          },
+          {
+            "id": "w4-ii-4a-2026-tue-0-5-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Vod,Bou,Bul"
+          },
+          {
+            "id": "w4-ii-4a-2026-tue-7-8-4",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Vod,Bou,Bul"
+          },
+          {
+            "id": "w4-ii-4a-2026-thu-0-5-5",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "ZZK Vod,Bou,Bul"
+          },
+          {
+            "id": "w4-ii-4a-2026-thu-7-8-6",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ZZK Vod,Bou,Bul"
+          },
+          {
+            "id": "w4-ii-4a-2026-fri-0-5-7",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "Vzdělávací centrum Slavnostní vyřazení"
+          }
+        ],
+        "III/1A/2026": [
+          {
+            "id": "w4-iii-1a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Dou . 53-54"
+          },
+          {
+            "id": "w4-iii-1a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Dou 55-56"
+          },
+          {
+            "id": "w4-iii-1a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "ŘSV Dou . 19-20"
+          },
+          {
+            "id": "w4-iii-1a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok 45-46"
+          },
+          {
+            "id": "w4-iii-1a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Dou 57-58"
+          },
+          {
+            "id": "w4-iii-1a-2026-tue-2-3-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Dou . 21-22"
+          },
+          {
+            "id": "w4-iii-1a-2026-tue-4-5-7",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok 47-48"
+          },
+          {
+            "id": "w4-iii-1a-2026-tue-7-8-8",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Šmo,Han 51-52"
+          },
+          {
+            "id": "w4-iii-1a-2026-wed-0-5-9",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SDP Dou . 59-64"
+          },
+          {
+            "id": "w4-iii-1a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Šmo,Han úplovna - SŠ 53-54"
+          },
+          {
+            "id": "w4-iii-1a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šmo,Han 55-56"
+          },
+          {
+            "id": "w4-iii-1a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Čep Aula přednáška pyrotechnika 101-102"
+          },
+          {
+            "id": "w4-iii-1a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Dou . 65-66"
+          },
+          {
+            "id": "w4-iii-1a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Dou . 67-68"
+          },
+          {
+            "id": "w4-iii-1a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Šiz . 85-86"
+          },
+          {
+            "id": "w4-iii-1a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PRA Šiz S33 . 87-88"
+          },
+          {
+            "id": "w4-iii-1a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Šmo,Han 57-58"
+          }
+        ],
+        "III/2A/2026": [
+          {
+            "id": "w4-iii-2a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac 61-62"
+          },
+          {
+            "id": "w4-iii-2a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 57-58"
+          },
+          {
+            "id": "w4-iii-2a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PPČ Hul,Šen TV - SŠ . 13-14"
+          },
+          {
+            "id": "w4-iii-2a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac . 63-64"
+          },
+          {
+            "id": "w4-iii-2a-2026-tue-0-3-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SPP Kar . 97-100"
+          },
+          {
+            "id": "w4-iii-2a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe . 87-88"
+          },
+          {
+            "id": "w4-iii-2a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Uhe . 89-90"
+          },
+          {
+            "id": "w4-iii-2a-2026-wed-0-3-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen Přezkoušení 59-62"
+          },
+          {
+            "id": "w4-iii-2a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Kac . 65-66"
+          },
+          {
+            "id": "w4-iii-2a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac . 67-68"
+          },
+          {
+            "id": "w4-iii-2a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Hul,Šen TV - SŠ 63-64"
+          },
+          {
+            "id": "w4-iii-2a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Uhe Aula přednáška pyrotechnika 101-102"
+          },
+          {
+            "id": "w4-iii-2a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Jed 45-46"
+          },
+          {
+            "id": "w4-iii-2a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Jed 47-48"
+          },
+          {
+            "id": "w4-iii-2a-2026-fri-0-3-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Liš 51-54"
+          },
+          {
+            "id": "w4-iii-2a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Liš S33 . 55-56"
+          }
+        ],
+        "III/3A/2026": [
+          {
+            "id": "w4-iii-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Vaš 59-60"
+          },
+          {
+            "id": "w4-iii-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Vaš . 21-22"
+          },
+          {
+            "id": "w4-iii-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Vaš 61-62"
+          },
+          {
+            "id": "w4-iii-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Vaš . 63-64"
+          },
+          {
+            "id": "w4-iii-3a-2026-tue-0-3-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SDP Vaš . 65-68"
+          },
+          {
+            "id": "w4-iii-3a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot 57-58"
+          },
+          {
+            "id": "w4-iii-3a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ŘSV Vaš . 23-24"
+          },
+          {
+            "id": "w4-iii-3a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Nok krizová komunikace 37-38"
+          },
+          {
+            "id": "w4-iii-3a-2026-wed-2-5-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KPE Nok,Jed krizová komunikace 39-42"
+          },
+          {
+            "id": "w4-iii-3a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok,Jed krizová komunikace 43-44"
+          },
+          {
+            "id": "w4-iii-3a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Nok 45-46"
+          },
+          {
+            "id": "w4-iii-3a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Jan Aula přednáška pyrotechnika 97-98"
+          },
+          {
+            "id": "w4-iii-3a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot Přezkoušení 59-60"
+          },
+          {
+            "id": "w4-iii-3a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Váv,Sot Přezkoušení 61-62"
+          },
+          {
+            "id": "w4-iii-3a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Nok 47-48"
+          },
+          {
+            "id": "w4-iii-3a-2026-fri-2-5-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "SPP Jan . 99-102"
+          }
+        ],
+        "III/4A/2026": [
+          {
+            "id": "w4-iii-4a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "SPP Vys . 93-98"
+          },
+          {
+            "id": "w4-iii-4a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Vys S33 . 99-100"
+          },
+          {
+            "id": "w4-iii-4a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Syc 57-58"
+          },
+          {
+            "id": "w4-iii-4a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Kop,Nov 57-58"
+          },
+          {
+            "id": "w4-iii-4a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SCP Čer 9-10"
+          },
+          {
+            "id": "w4-iii-4a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Syc 59-60"
+          },
+          {
+            "id": "w4-iii-4a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Syc 61-62"
+          },
+          {
+            "id": "w4-iii-4a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Syc . 63-64"
+          },
+          {
+            "id": "w4-iii-4a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Kop,Nov Přezkoušení 59-60"
+          },
+          {
+            "id": "w4-iii-4a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Kop,Nov Přezkoušení 61-62"
+          },
+          {
+            "id": "w4-iii-4a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed 47-48"
+          },
+          {
+            "id": "w4-iii-4a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Vys Aula přednáška pyrotechnika 101-102"
+          },
+          {
+            "id": "w4-iii-4a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Syc . 65-66"
+          },
+          {
+            "id": "w4-iii-4a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Syc . 67-68"
+          },
+          {
+            "id": "w4-iii-4a-2026-fri-0-3-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "KRI Raš . 57-60"
+          },
+          {
+            "id": "w4-iii-4a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KRI Raš,Bul 017, 029 . 61-62"
+          }
+        ],
+        "IV/1A/2026": [
+          {
+            "id": "w4-iv-1a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šaf,Jad 21-22"
+          },
+          {
+            "id": "w4-iv-1a-2026-mon-2-5-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KPE Jed 11-14"
+          },
+          {
+            "id": "w4-iv-1a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "ŘSV Dou 1-2"
+          },
+          {
+            "id": "w4-iv-1a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Jed 15-16"
+          },
+          {
+            "id": "w4-iv-1a-2026-tue-2-3-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PPČ Šaf,Jad TV - SŠ . 11-12"
+          },
+          {
+            "id": "w4-iv-1a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "ŘSV Dou 3-4"
+          },
+          {
+            "id": "w4-iv-1a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Dou 23-24"
+          },
+          {
+            "id": "w4-iv-1a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 33-34"
+          },
+          {
+            "id": "w4-iv-1a-2026-wed-2-3-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "MBP Mar,Flx 7-8"
+          },
+          {
+            "id": "w4-iv-1a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SJP Mar,Flx 3-4"
+          },
+          {
+            "id": "w4-iv-1a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Dou 25-26"
+          },
+          {
+            "id": "w4-iv-1a-2026-thu-0-1-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 35-36"
+          },
+          {
+            "id": "w4-iv-1a-2026-thu-2-3-13",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KRI Koš 21-22"
+          },
+          {
+            "id": "w4-iv-1a-2026-thu-4-5-14",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Šiz . 33-34"
+          },
+          {
+            "id": "w4-iv-1a-2026-thu-7-8-15",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Šiz S33 . 35-36"
+          },
+          {
+            "id": "w4-iv-1a-2026-fri-0-1-16",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Dou 27-28"
+          },
+          {
+            "id": "w4-iv-1a-2026-fri-2-3-17",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Jed 17-18"
+          },
+          {
+            "id": "w4-iv-1a-2026-fri-4-5-18",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Dou 29-30"
+          }
+        ],
+        "IV/2A/2026": [
+          {
+            "id": "w4-iv-2a-2026-mon-0-5-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Šmo,Knt Kladno 19-24"
+          },
+          {
+            "id": "w4-iv-2a-2026-mon-7-8-2",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Jav 016, 029 21-22"
+          },
+          {
+            "id": "w4-iv-2a-2026-tue-0-1-3",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Šmo,Knt 23-24"
+          },
+          {
+            "id": "w4-iv-2a-2026-tue-2-3-4",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Nok 13-14"
+          },
+          {
+            "id": "w4-iv-2a-2026-tue-4-5-5",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Hab 21-22"
+          },
+          {
+            "id": "w4-iv-2a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Jav 016, 029 23-24"
+          },
+          {
+            "id": "w4-iv-2a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 33-34"
+          },
+          {
+            "id": "w4-iv-2a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "ŘSV Hab 3-4"
+          },
+          {
+            "id": "w4-iv-2a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Hab 23-24"
+          },
+          {
+            "id": "w4-iv-2a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Jav 016, 029 25-26"
+          },
+          {
+            "id": "w4-iv-2a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 35-36"
+          },
+          {
+            "id": "w4-iv-2a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Nok 15-16"
+          },
+          {
+            "id": "w4-iv-2a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Jav 016, 029 27-28"
+          },
+          {
+            "id": "w4-iv-2a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Hab 25-26"
+          },
+          {
+            "id": "w4-iv-2a-2026-fri-0-3-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "TPŘ Šmo,Knt 9-12"
+          },
+          {
+            "id": "w4-iv-2a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok 17-18"
+          }
+        ],
+        "IV/3A/2026": [
+          {
+            "id": "w4-iv-3a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "KPE Nok,Jed . 9-10"
+          },
+          {
+            "id": "w4-iv-3a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "KPE Nok 11-12"
+          },
+          {
+            "id": "w4-iv-3a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SJP Mar,Flx 5-6"
+          },
+          {
+            "id": "w4-iv-3a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "MBP Mar,Flx 7-8"
+          },
+          {
+            "id": "w4-iv-3a-2026-tue-0-5-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Hul,Šen Kladno 19-24"
+          },
+          {
+            "id": "w4-iv-3a-2026-tue-7-8-6",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "KPE Nok 13-14"
+          },
+          {
+            "id": "w4-iv-3a-2026-wed-0-1-7",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 33-34"
+          },
+          {
+            "id": "w4-iv-3a-2026-wed-2-3-8",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Tax 21-22"
+          },
+          {
+            "id": "w4-iv-3a-2026-wed-4-5-9",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Maz 017, 029 25-26"
+          },
+          {
+            "id": "w4-iv-3a-2026-wed-7-8-10",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PPČ Hul,Šen TV - SŠ . 11-12"
+          },
+          {
+            "id": "w4-iv-3a-2026-thu-0-1-11",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SPP Aula 35-36"
+          },
+          {
+            "id": "w4-iv-3a-2026-thu-2-3-12",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Maz 017, 029 27-28"
+          },
+          {
+            "id": "w4-iv-3a-2026-thu-4-5-13",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "KPE Nok 15-16"
+          },
+          {
+            "id": "w4-iv-3a-2026-thu-7-8-14",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Hul,Šen úplovna - SŠ 19-20"
+          },
+          {
+            "id": "w4-iv-3a-2026-fri-0-1-15",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Tax 23-24"
+          },
+          {
+            "id": "w4-iv-3a-2026-fri-2-3-16",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Hul,Šen 21-22"
+          },
+          {
+            "id": "w4-iv-3a-2026-fri-4-5-17",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Tax 25-26"
+          }
+        ],
+        "IV/4A/2026": [
+          {
+            "id": "w4-iv-4a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Lia,Jav 016, 028 23-24"
+          },
+          {
+            "id": "w4-iv-4a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Kac 19-20"
+          },
+          {
+            "id": "w4-iv-4a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PDP Váv,Sot 19-20"
+          },
+          {
+            "id": "w4-iv-4a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PPČ Váv,Sot TV - SŠ . 11-12"
+          },
+          {
+            "id": "w4-iv-4a-2026-tue-0-1-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Lia,Jav 016, 028 25-26"
+          },
+          {
+            "id": "w4-iv-4a-2026-tue-2-5-6",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 5,
+            "raw": "KPE Jed 13-16"
+          },
+          {
+            "id": "w4-iv-4a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 31-32"
+          },
+          {
+            "id": "w4-iv-4a-2026-wed-0-5-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Váv,Sot Kladno 19-24"
+          },
+          {
+            "id": "w4-iv-4a-2026-wed-7-8-9",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 33-34"
+          },
+          {
+            "id": "w4-iv-4a-2026-thu-0-1-10",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac 21-22"
+          },
+          {
+            "id": "w4-iv-4a-2026-thu-2-3-11",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "PDP Váv,Sot 21-22"
+          },
+          {
+            "id": "w4-iv-4a-2026-thu-4-5-12",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "ŘSV Kac 3-4"
+          },
+          {
+            "id": "w4-iv-4a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SDP Kac 23-24"
+          },
+          {
+            "id": "w4-iv-4a-2026-fri-0-1-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Kac 25-26"
+          },
+          {
+            "id": "w4-iv-4a-2026-fri-2-3-15",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Aula 35-36"
+          },
+          {
+            "id": "w4-iv-4a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Lia,Jav 016, 028 27-28"
+          }
+        ],
+        "IV/5A/2026": [
+          {
+            "id": "w4-iv-5a-2026-mon-0-1-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "SDP Ber 17-18"
+          },
+          {
+            "id": "w4-iv-5a-2026-mon-2-3-2",
+            "dayId": "mon",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 016, 029 21-22"
+          },
+          {
+            "id": "w4-iv-5a-2026-mon-4-5-3",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Ber 19-20"
+          },
+          {
+            "id": "w4-iv-5a-2026-mon-7-8-4",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PDP Kop,Nov 19-20"
+          },
+          {
+            "id": "w4-iv-5a-2026-tue-0-3-5",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "SDP Ber 21-24"
+          },
+          {
+            "id": "w4-iv-5a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Jav 016, 029 23-24"
+          },
+          {
+            "id": "w4-iv-5a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 31-32"
+          },
+          {
+            "id": "w4-iv-5a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 25-26"
+          },
+          {
+            "id": "w4-iv-5a-2026-wed-2-3-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Ber 25-26"
+          },
+          {
+            "id": "w4-iv-5a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "ŘSV Ber 3-4"
+          },
+          {
+            "id": "w4-iv-5a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 33-34"
+          },
+          {
+            "id": "w4-iv-5a-2026-thu-0-5-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 5,
+            "raw": "PPZ Kop,Nov Kladno 19-24"
+          },
+          {
+            "id": "w4-iv-5a-2026-thu-7-8-13",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "AIT Kou,Jav 016, 029 27-28"
+          },
+          {
+            "id": "w4-iv-5a-2026-fri-0-1-14",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PDP Kop,Nov 21-22"
+          },
+          {
+            "id": "w4-iv-5a-2026-fri-2-3-15",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Aula 35-36"
+          },
+          {
+            "id": "w4-iv-5a-2026-fri-4-5-16",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Bou 31-32"
+          }
+        ],
+        "IV/6A/2026": [
+          {
+            "id": "w4-iv-6a-2026-mon-0-3-1",
+            "dayId": "mon",
+            "slotStart": 0,
+            "slotEnd": 3,
+            "raw": "PRA Uhe 21-24"
+          },
+          {
+            "id": "w4-iv-6a-2026-mon-4-5-2",
+            "dayId": "mon",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "AIT Kou,Jav 016, 029 19-20"
+          },
+          {
+            "id": "w4-iv-6a-2026-mon-7-8-3",
+            "dayId": "mon",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Uhe 25-26"
+          },
+          {
+            "id": "w4-iv-6a-2026-tue-0-1-4",
+            "dayId": "tue",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Uhe 27-28"
+          },
+          {
+            "id": "w4-iv-6a-2026-tue-2-3-5",
+            "dayId": "tue",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 016, 029 21-22"
+          },
+          {
+            "id": "w4-iv-6a-2026-tue-4-5-6",
+            "dayId": "tue",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "SDP Syc 23-24"
+          },
+          {
+            "id": "w4-iv-6a-2026-tue-7-8-7",
+            "dayId": "tue",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 31-32"
+          },
+          {
+            "id": "w4-iv-6a-2026-wed-0-1-8",
+            "dayId": "wed",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "PRA Uhe 29-30"
+          },
+          {
+            "id": "w4-iv-6a-2026-wed-2-3-9",
+            "dayId": "wed",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "AIT Kou,Jav 016, 029 23-24"
+          },
+          {
+            "id": "w4-iv-6a-2026-wed-4-5-10",
+            "dayId": "wed",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe 31-32"
+          },
+          {
+            "id": "w4-iv-6a-2026-wed-7-8-11",
+            "dayId": "wed",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "SPP Aula 33-34"
+          },
+          {
+            "id": "w4-iv-6a-2026-thu-0-1-12",
+            "dayId": "thu",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 25-26"
+          },
+          {
+            "id": "w4-iv-6a-2026-thu-2-3-13",
+            "dayId": "thu",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SDP Syc 25-26"
+          },
+          {
+            "id": "w4-iv-6a-2026-thu-4-5-14",
+            "dayId": "thu",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "PRA Uhe . 33-34"
+          },
+          {
+            "id": "w4-iv-6a-2026-thu-7-8-15",
+            "dayId": "thu",
+            "slotStart": 7,
+            "slotEnd": 8,
+            "raw": "PRA Uhe,Mak 028, 017 . 35-36"
+          },
+          {
+            "id": "w4-iv-6a-2026-fri-0-1-16",
+            "dayId": "fri",
+            "slotStart": 0,
+            "slotEnd": 1,
+            "raw": "AIT Kou,Jav 016, 029 27-28"
+          },
+          {
+            "id": "w4-iv-6a-2026-fri-2-3-17",
+            "dayId": "fri",
+            "slotStart": 2,
+            "slotEnd": 3,
+            "raw": "SPP Aula 35-36"
+          },
+          {
+            "id": "w4-iv-6a-2026-fri-4-5-18",
+            "dayId": "fri",
+            "slotStart": 4,
+            "slotEnd": 5,
+            "raw": "MBP Mar,Flx 7-8"
+          }
+        ],
+        "ZOP VŠ-4A": [],
+        "ZOP VŠ-5A/2027": [],
         "TECC AB-26A": [],
         "TECC LE-5A": [],
         "TECC LE-6A": [],
